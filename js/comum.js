@@ -10,6 +10,9 @@ export const STATUS = {
   aberto:     { rot:'Inscrições abertas', classe:'badge-ok' },
   encerrando: { rot:'Encerrando',         classe:'badge-warn' },
   previsto:   { rot:'Previsto',           classe:'badge-info' },
+  // 30/11/2026: concurso anunciado em fonte oficial (autorizado, banca
+  // contratada) mas SEM edital. Não tem prazo nem salário confirmado.
+  em_breve:   { rot:'Em breve',           classe:'badge-info' },
   encerrado:  { rot:'Encerrado',          classe:'badge-neutro' },
 };
 
@@ -66,6 +69,10 @@ export function prioridadePrazo(e){
   if(e.status === 'encerrado' || (dias !== null && dias < 0)){
     return { grupo:2, chave:-(new Date(e.inscricaoFim || 0).getTime()) };
   }
+  // "Em breve" (sem edital) fica depois dos previstos com edital.
+  if(e.status === 'em_breve'){
+    return { grupo:1.5, chave:-(new Date(e.capturadoEm || 0).getTime()) };
+  }
   if(dias === null){
     return { grupo:1, chave:-(new Date(e.capturadoEm || 0).getTime()) };
   }
@@ -110,7 +117,9 @@ export function cardEdital(e, { favorito = false, interativo = true } = {}){
 
   // O bloco de prazo muda de sentido conforme o status.
   let prazoHtml;
-  if(e.status === 'previsto'){
+  if(e.status === 'em_breve'){
+    prazoHtml = `<div class="prazo"><b>Edital em breve</b>${esc(e.previsaoEdital || 'sem data definida')}</div>`;
+  }else if(e.status === 'previsto'){
     prazoHtml = `<div class="prazo"><b>Aguardando</b>edital não publicado</div>`;
   }else if(e.status === 'encerrado'){
     prazoHtml = `<div class="prazo"><b>Encerrado</b>em ${dataBR(e.inscricaoFim)}</div>`;
@@ -235,6 +244,9 @@ export function animarNumero(el, alvo){
 }
 
 export function renderStats(editais){
+  // "Em breve" não tem edital: vagas e salário são só previsão e não
+  // entram nos números da vitrine (30/11/2026).
+  editais = editais.filter(e => e.status !== 'em_breve');
   const abertos = editais.filter(e => e.status === 'aberto' || e.status === 'encerrando');
   const vagas = editais.reduce((s,e) => s + numeroVagas(e.vagas), 0);
   const salarios = editais.map(e => e.salario || 0).filter(s => s > 0);

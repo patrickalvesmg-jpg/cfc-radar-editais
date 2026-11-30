@@ -89,8 +89,19 @@ function render(e){
                + 'antes de se inscrever.';
   }
 
+  const emBreve = e.status === 'em_breve';
+  if (emBreve) {
+    // Concurso anunciado, sem edital (30/11/2026): o valor, quando há,
+    // saiu do anúncio oficial, não de tabela de edital.
+    rotuloSalario = 'Remuneração prevista';
+    obsSalario = 'Valor citado no anúncio oficial. O edital ainda não saiu: '
+               + 'confirme quando for publicado.';
+  }
+
   let prazoTexto;
-  if(e.status === 'previsto'){
+  if(emBreve){
+    prazoTexto = 'Edital ainda não publicado' + (e.situacao ? ` — ${esc(e.situacao)}` : '');
+  }else if(e.status === 'previsto'){
     prazoTexto = 'Edital ainda não publicado';
   }else if(e.status === 'encerrado'){
     prazoTexto = `Encerrado em ${dataBR(e.inscricaoFim)}`;
@@ -145,6 +156,7 @@ function render(e){
               ? `${dataBR(e.inscricaoInicio)} a ${dataBR(e.inscricaoFim)}`
               : (e.inscricaoFim ? `até ${dataBR(e.inscricaoFim)}` : ''))}
           ${linha('Situação', prazoTexto)}
+          ${linha('Previsão do edital', esc(e.previsaoEdital || ''))}
           ${linha('Data da prova', e.dataProva ? dataBR(e.dataProva) : '')}
           ${linha('Taxa de inscrição', e.taxaInscricao ? brl.format(e.taxaInscricao) : '')}
         </div>
@@ -161,7 +173,17 @@ function render(e){
         </div>
 
         <div class="card" style="padding:var(--s-5);margin-top:var(--s-4)">
-          <h2 style="font-size:var(--t-h3);margin-bottom:var(--s-3)">Como se inscrever</h2>
+          <h2 style="font-size:var(--t-h3);margin-bottom:var(--s-3)">${emBreve ? 'Acompanhe este concurso' : 'Como se inscrever'}</h2>
+          ${emBreve && inscricao ? `
+            <p style="color:var(--cinza);font-size:var(--t-sm);margin:0 0 var(--s-4)">
+              O edital ainda não foi publicado. Este é o anúncio oficial do
+              concurso. Salve nos favoritos: quando o edital sair, ele entra
+              no radar com prazo e salário conferidos.
+            </p>
+            <a href="${esc(inscricao)}" class="btn btn-lima btn-block"
+               target="_blank" rel="noopener noreferrer nofollow">Ver anúncio oficial</a>
+            <p class="micro-fonte">${esc(new URL(inscricao).hostname)}</p>
+          ` : ''}
           ${pdf ? `
             <a href="${esc(pdf)}" class="btn btn-lima btn-block"
                target="_blank" rel="noopener noreferrer nofollow">
@@ -184,7 +206,7 @@ function render(e){
             </a>
           ` : ''}
 
-          ${inscricao ? `
+          ${emBreve ? '' : inscricao ? `
             <p style="color:var(--cinza);font-size:var(--t-sm);margin:${pdf ? 'var(--s-5) 0 var(--s-4)' : '0 0 var(--s-4)'}">
               ${pdf
                 ? 'A inscrição é feita no site oficial do concurso.'
