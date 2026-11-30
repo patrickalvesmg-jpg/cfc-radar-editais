@@ -15,7 +15,7 @@
   {
     "dominio": "fundacaofafipa.org.br",
     "nome": "Fundação FAFIPA",
-    "editais": 15,
+    "editais": 17,
     "fontePrimaria": true,
     "site": "https://www.fundacaofafipa.org.br/",
     "estados": [
@@ -29,6 +29,27 @@
       "TO"
     ],
     "situacao": "reserva"
+  },
+  {
+    "dominio": "objetivas.com.br",
+    "nome": "Objetiva Concursos",
+    "editais": 12,
+    "fontePrimaria": false,
+    "site": "https://objetivas.com.br/",
+    "estados": [
+      "BA",
+      "ES",
+      "GO",
+      "MG",
+      "MT",
+      "PE",
+      "PR",
+      "RS",
+      "SC",
+      "SE",
+      "SP"
+    ],
+    "situacao": "em_uso"
   },
   {
     "dominio": "cebraspe.org.br",
@@ -67,34 +88,31 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "objetivas.com.br",
-    "nome": "Objetiva Concursos",
-    "editais": 11,
-    "fontePrimaria": false,
-    "site": "https://objetivas.com.br/",
-    "estados": [
-      "BA",
-      "ES",
-      "GO",
-      "MG",
-      "MT",
-      "PE",
-      "PR",
-      "RS",
-      "SC",
-      "SE",
-      "SP"
-    ],
-    "situacao": "em_uso"
-  },
-  {
     "dominio": "igeduc.selecao.net.br",
     "nome": "Igeduc",
-    "editais": 10,
+    "editais": 11,
     "fontePrimaria": false,
     "site": "https://igeduc.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
+  },
+  {
+    "dominio": "legalleconcursos.com.br",
+    "nome": "Legalle Concursos",
+    "editais": 9,
+    "fontePrimaria": false,
+    "site": "https://portal.editais.legalleconcursos.com.br/",
+    "estados": [
+      "BA",
+      "MG",
+      "PI",
+      "PR",
+      "RO",
+      "RS",
+      "SC",
+      "SP"
+    ],
+    "situacao": "em_uso"
   },
   {
     "dominio": "avancasp.org.br",
@@ -141,22 +159,40 @@
     "situacao": "em_uso"
   },
   {
-    "dominio": "legalleconcursos.com.br",
-    "nome": "Legalle Concursos",
-    "editais": 8,
+    "dominio": "consulpam.com.br",
+    "nome": "Consulpam",
+    "editais": 7,
     "fontePrimaria": false,
-    "site": "https://portal.editais.legalleconcursos.com.br/",
+    "site": "https://consulpam.com.br/",
     "estados": [
       "BA",
+      "CE",
+      "DF",
+      "GO",
+      "MA",
       "MG",
+      "PA",
+      "PB",
+      "PE",
       "PI",
       "PR",
-      "RO",
+      "RJ",
+      "RN",
       "RS",
       "SC",
-      "SP"
+      "SP",
+      "TO"
     ],
     "situacao": "em_uso"
+  },
+  {
+    "dominio": "cotec.fadenor.com.br",
+    "nome": "COTEC",
+    "editais": 7,
+    "fontePrimaria": false,
+    "site": "https://cotec.fadenor.com.br/",
+    "estados": [],
+    "situacao": "reserva"
   },
   {
     "dominio": "ibam-concursos.org.br",
@@ -177,27 +213,11 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "consesp.com.br",
-    "nome": "CONSESP",
-    "editais": 6,
+    "dominio": "inepam.org.br",
+    "nome": "INEPAM",
+    "editais": 7,
     "fontePrimaria": false,
-    "site": "https://www.consesp.com.br/",
-    "estados": [
-      "GO",
-      "MG",
-      "MS",
-      "PR",
-      "SC",
-      "SP"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "cotec.fadenor.com.br",
-    "nome": "COTEC",
-    "editais": 6,
-    "fontePrimaria": false,
-    "site": "https://cotec.fadenor.com.br/",
+    "site": "https://inepam.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -258,40 +278,40 @@
     "situacao": "em_uso"
   },
   {
-    "dominio": "inepam.org.br",
-    "nome": "INEPAM",
-    "editais": 6,
+    "dominio": "consesp.com.br",
+    "nome": "CONSESP",
+    "editais": 5,
     "fontePrimaria": false,
-    "site": "https://inepam.org.br/",
-    "estados": [],
+    "site": "https://www.consesp.com.br/",
+    "estados": [
+      "GO",
+      "MG",
+      "MS",
+      "PR",
+      "SC",
+      "SP"
+    ],
     "situacao": "reserva"
   },
   {
-    "dominio": "consulpam.com.br",
-    "nome": "Consulpam",
+    "dominio": "fundatec.org.br",
+    "nome": "FUNDATEC",
     "editais": 5,
     "fontePrimaria": false,
-    "site": "https://consulpam.com.br/",
+    "site": "https://www.fundatec.org.br/",
     "estados": [
-      "BA",
-      "CE",
-      "DF",
-      "GO",
-      "MA",
+      "AM",
+      "AP",
       "MG",
-      "PA",
-      "PB",
+      "MT",
       "PE",
-      "PI",
       "PR",
-      "RJ",
-      "RN",
       "RS",
       "SC",
       "SP",
       "TO"
     ],
-    "situacao": "em_uso"
+    "situacao": "reserva"
   },
   {
     "dominio": "imperioconcursos.com.br",
@@ -310,20 +330,25 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "indepac.selecao.net.br",
+    "nome": "INDEPAC",
+    "editais": 5,
+    "fontePrimaria": false,
+    "site": "https://indepac.selecao.net.br/",
+    "estados": [
+      "MG",
+      "PR",
+      "SC",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutoindec.org.br",
     "nome": "Instituto INDEC",
     "editais": 5,
     "fontePrimaria": false,
     "site": "https://institutoindec.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "institutolegalle.org.br",
-    "nome": "Instituto Legalle",
-    "editais": 5,
-    "fontePrimaria": false,
-    "site": "https://institutolegalle.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -358,26 +383,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "fundatec.org.br",
-    "nome": "FUNDATEC",
-    "editais": 4,
-    "fontePrimaria": false,
-    "site": "https://www.fundatec.org.br/",
-    "estados": [
-      "AM",
-      "AP",
-      "MG",
-      "MT",
-      "PE",
-      "PR",
-      "RS",
-      "SC",
-      "SP",
-      "TO"
-    ],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "funvapi.com.br",
     "nome": "FUNVAPI",
     "editais": 4,
@@ -407,20 +412,6 @@
     "site": "https://www.ibamsp-concursos.org.br/",
     "estados": [
       "RJ",
-      "SC",
-      "SP"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "indepac.selecao.net.br",
-    "nome": "INDEPAC",
-    "editais": 4,
-    "fontePrimaria": false,
-    "site": "https://indepac.selecao.net.br/",
-    "estados": [
-      "MG",
-      "PR",
       "SC",
       "SP"
     ],
@@ -461,6 +452,15 @@
       "SC",
       "SP"
     ],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutolegalle.org.br",
+    "nome": "Instituto Legalle",
+    "editais": 4,
+    "fontePrimaria": false,
+    "site": "https://institutolegalle.org.br/",
+    "estados": [],
     "situacao": "reserva"
   },
   {
@@ -518,6 +518,33 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "unioeste.br",
+    "nome": "Unioeste",
+    "editais": 4,
+    "fontePrimaria": false,
+    "site": "https://www.unioeste.br/",
+    "estados": [
+      "PR",
+      "SC"
+    ],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "vunesp.com.br",
+    "nome": "VUNESP",
+    "editais": 4,
+    "fontePrimaria": false,
+    "site": "https://www.vunesp.com.br/",
+    "estados": [
+      "PR",
+      "RJ",
+      "RO",
+      "SC",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "abcp.selecao.net.br",
     "nome": "ABCP",
     "editais": 3,
@@ -541,12 +568,56 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "concursosfau.com.br",
+    "nome": "Concursosfau",
+    "editais": 3,
+    "fontePrimaria": false,
+    "site": "https://concursosfau.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "facetconcursos.com.br",
     "nome": "Facetconcursos",
     "editais": 3,
     "fontePrimaria": false,
     "site": "https://facetconcursos.com.br/",
     "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "conhecimento.fgv.br",
+    "nome": "FGV",
+    "editais": 3,
+    "fontePrimaria": false,
+    "site": "https://conhecimento.fgv.br/",
+    "estados": [
+      "AC",
+      "AL",
+      "AM",
+      "BA",
+      "CE",
+      "DF",
+      "ES",
+      "GO",
+      "MA",
+      "MG",
+      "MS",
+      "MT",
+      "PA",
+      "PE",
+      "PI",
+      "PR",
+      "RJ",
+      "RN",
+      "RO",
+      "RR",
+      "RS",
+      "SC",
+      "SE",
+      "SP",
+      "TO"
+    ],
     "situacao": "reserva"
   },
   {
@@ -683,6 +754,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "institutoreferencia.org.br",
+    "nome": "Institutoreferencia",
+    "editais": 3,
+    "fontePrimaria": false,
+    "site": "https://institutoreferencia.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutotupy.com.br",
     "nome": "Institutotupy",
     "editais": 3,
@@ -692,15 +772,12 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "integribrasil.com.br",
-    "nome": "Integri Brasil",
+    "dominio": "institutoverbena.ufg.br",
+    "nome": "Institutoverbena",
     "editais": 3,
     "fontePrimaria": false,
-    "site": "https://www.integribrasil.com.br/",
-    "estados": [
-      "RS",
-      "SP"
-    ],
+    "site": "https://institutoverbena.ufg.br/",
+    "estados": [],
     "situacao": "reserva"
   },
   {
@@ -722,6 +799,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "itame.selecao.net.br",
+    "nome": "ITAME",
+    "editais": 3,
+    "fontePrimaria": false,
+    "site": "https://itame.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "concursosjcm.com.br",
     "nome": "JCM Concursos",
     "editais": 3,
@@ -733,33 +819,12 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "selecon-mt.selecao.net.br",
-    "nome": "Selecon mt",
-    "editais": 3,
-    "fontePrimaria": false,
-    "site": "https://selecon-mt.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "sistemas.institutoverbena.ufg.br",
     "nome": "Sistemas",
     "editais": 3,
     "fontePrimaria": false,
     "site": "https://sistemas.institutoverbena.ufg.br/",
     "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "unioeste.br",
-    "nome": "Unioeste",
-    "editais": 3,
-    "fontePrimaria": false,
-    "site": "https://www.unioeste.br/",
-    "estados": [
-      "PR",
-      "SC"
-    ],
     "situacao": "reserva"
   },
   {
@@ -777,21 +842,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "vunesp.com.br",
-    "nome": "VUNESP",
-    "editais": 3,
-    "fontePrimaria": false,
-    "site": "https://www.vunesp.com.br/",
-    "estados": [
-      "PR",
-      "RJ",
-      "RO",
-      "SC",
-      "SP"
-    ],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "actio.srv.br",
     "nome": "ACTIO ASSESSORIA",
     "editais": 2,
@@ -801,6 +851,15 @@
       "SC",
       "SP"
     ],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "alphaselecoes.com.br",
+    "nome": "Alphaselecoes",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://alphaselecoes.com.br/",
+    "estados": [],
     "situacao": "reserva"
   },
   {
@@ -830,15 +889,6 @@
     "editais": 2,
     "fontePrimaria": false,
     "site": "https://aplicativa.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "concursosfau.com.br",
-    "nome": "Concursosfau",
-    "editais": 2,
-    "fontePrimaria": false,
-    "site": "https://concursosfau.com.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -875,38 +925,12 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "conhecimento.fgv.br",
-    "nome": "FGV",
+    "dominio": "fenix.selecao.site",
+    "nome": "FENIX",
     "editais": 2,
     "fontePrimaria": false,
-    "site": "https://conhecimento.fgv.br/",
-    "estados": [
-      "AC",
-      "AL",
-      "AM",
-      "BA",
-      "CE",
-      "DF",
-      "ES",
-      "GO",
-      "MA",
-      "MG",
-      "MS",
-      "MT",
-      "PA",
-      "PE",
-      "PI",
-      "PR",
-      "RJ",
-      "RN",
-      "RO",
-      "RR",
-      "RS",
-      "SC",
-      "SE",
-      "SP",
-      "TO"
-    ],
+    "site": "https://fenix.selecao.site/",
+    "estados": [],
     "situacao": "reserva"
   },
   {
@@ -975,6 +999,15 @@
     "editais": 2,
     "fontePrimaria": false,
     "site": "https://igecap.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "igecs.org.br",
+    "nome": "IGECS",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://igecs.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1064,39 +1097,15 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoreferencia.org.br",
-    "nome": "Institutoreferencia",
+    "dominio": "integribrasil.com.br",
+    "nome": "Integri Brasil",
     "editais": 2,
     "fontePrimaria": false,
-    "site": "https://institutoreferencia.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "institutoselecao.org.br",
-    "nome": "Institutoselecao",
-    "editais": 2,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "institutoverbena.ufg.br",
-    "nome": "Institutoverbena",
-    "editais": 2,
-    "fontePrimaria": false,
-    "site": "https://institutoverbena.ufg.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "itame.selecao.net.br",
-    "nome": "ITAME",
-    "editais": 2,
-    "fontePrimaria": false,
-    "site": "https://itame.selecao.net.br/",
-    "estados": [],
+    "site": "https://www.integribrasil.com.br/",
+    "estados": [
+      "RS",
+      "SP"
+    ],
     "situacao": "reserva"
   },
   {
@@ -1105,6 +1114,15 @@
     "editais": 2,
     "fontePrimaria": false,
     "site": "https://legatus.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "ps.idesg.org.br",
+    "nome": "PS",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://ps.idesg.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1139,6 +1157,15 @@
     "situacao": "em_uso"
   },
   {
+    "dominio": "selecon-mt.selecao.net.br",
+    "nome": "Selecon mt",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://selecon-mt.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "selecao.net.br",
     "nome": "Seleção Concursos",
     "editais": 2,
@@ -1169,6 +1196,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "2026cpvargem.fepese.org.br",
+    "nome": "2026cpvargem",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://2026cpvargem.fepese.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "abconcursospublicos.org",
     "nome": "AB Concursos Públicos",
     "editais": 1,
@@ -1184,11 +1220,11 @@
     "situacao": "em_uso"
   },
   {
-    "dominio": "alphaselecoes.com.br",
-    "nome": "Alphaselecoes",
+    "dominio": "acaobahiaorganizacao.com.br",
+    "nome": "Acaobahiaorganizacao",
     "editais": 1,
     "fontePrimaria": false,
-    "site": "https://alphaselecoes.com.br/",
+    "site": "https://acaobahiaorganizacao.com.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1207,6 +1243,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://aplims.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "araujos.mg.gov.br",
+    "nome": "Araujos",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://araujos.mg.gov.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1265,11 +1310,31 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "cematconcurso.com.br",
+    "nome": "CEMAT",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://www.cematconcurso.com.br/",
+    "estados": [
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "centraldeconcursos.fcpc.ufc.br",
     "nome": "Centraldeconcursos",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://centraldeconcursos.fcpc.ufc.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "cepasf.com.br",
+    "nome": "Cepasf",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://cepasf.com.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1296,6 +1361,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "cis-itu.com.br",
+    "nome": "Cis itu",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://cis-itu.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "comperve.ufrn.br",
     "nome": "COMPERVE/UFRN",
     "editais": 1,
@@ -1304,15 +1378,6 @@
     "estados": [
       "RN"
     ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "concursosinbraedem.org.br",
-    "nome": "Concursosinbraedem",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://concursosinbraedem.org.br/",
-    "estados": [],
     "situacao": "reserva"
   },
   {
@@ -1371,6 +1436,18 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "epts.com.br",
+    "nome": "EPTS",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://www.epts.com.br/",
+    "estados": [
+      "AM",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "evoconcursos.com.br",
     "nome": "Evoconcursos",
     "editais": 1,
@@ -1389,15 +1466,6 @@
       "AL",
       "MG"
     ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "fenix.selecao.site",
-    "nome": "FENIX",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://fenix.selecao.site/",
-    "estados": [],
     "situacao": "reserva"
   },
   {
@@ -1470,6 +1538,15 @@
     "estados": [
       "GO"
     ],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "hcassessoriaadm.com.br",
+    "nome": "Hcassessoriaadm",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://hcassessoriaadm.com.br/",
+    "estados": [],
     "situacao": "reserva"
   },
   {
@@ -1619,6 +1696,24 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "inbraedem.selecao.net.br",
+    "nome": "Inbraedem",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://inbraedem.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "inscricoesceibtec.com.br",
+    "nome": "Inscricoesceibtec",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://inscricoesceibtec.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "aplicativa.net.br",
     "nome": "Instituto Aplicativa",
     "editais": 1,
@@ -1636,6 +1731,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutofenix.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutofrankduarte.com.br",
+    "nome": "Institutofrankduarte",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutofrankduarte.com.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1663,6 +1767,33 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoiaspe.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutonazare.selecao.net.br",
+    "nome": "Institutonazare",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutonazare.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.selecao.net.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.org.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1730,6 +1861,24 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://jcmconcursos.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "joaoneiva.es.gov.br",
+    "nome": "Joaoneiva",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://joaoneiva.es.gov.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "marilandia.es.leg.br",
+    "nome": "Marilandia",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://marilandia.es.leg.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1868,6 +2017,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "sis.consesp.com.br",
+    "nome": "SIS",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://sis.consesp.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "sistemas.cpcon.uepb.edu.br",
     "nome": "Sistemas",
     "editais": 1,
@@ -1929,6 +2087,26 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "univali.selecao.net.br",
+    "nome": "Univali",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://univali.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "univali.br",
+    "nome": "UNIVALI",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://portal.univali.br/",
+    "estados": [
+      "SC"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "valespe.com.br",
     "nome": "Valespe",
     "editais": 1,
@@ -1947,6 +2125,20 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "w2consultores.com.br",
+    "nome": "W2 Auditoria e Consultoria",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://www.w2consultores.com.br/",
+    "estados": [
+      "ES",
+      "GO",
+      "MG",
+      "MT"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "wjconcursos.com.br",
     "nome": "Wjconcursos",
     "editais": 1,
@@ -1962,6 +2154,20 @@
     "fontePrimaria": false,
     "site": "https://www2.fundatec.org.br/",
     "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "apiceconsultoria.com",
+    "nome": "Ápice",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://apiceconsultoria.com/",
+    "estados": [
+      "PB",
+      "PE",
+      "PR",
+      "SP"
+    ],
     "situacao": "reserva"
   },
   {
@@ -2271,17 +2477,6 @@
     "estados": [
       "MG",
       "RJ"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "cematconcurso.com.br",
-    "nome": "CEMAT",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://www.cematconcurso.com.br/",
-    "estados": [
-      "SP"
     ],
     "situacao": "reserva"
   },
@@ -2749,18 +2944,6 @@
       "RN",
       "RS",
       "SC",
-      "SP"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "epts.com.br",
-    "nome": "EPTS",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://www.epts.com.br/",
-    "estados": [
-      "AM",
       "SP"
     ],
     "situacao": "reserva"
@@ -5675,17 +5858,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "univali.br",
-    "nome": "UNIVALI",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://portal.univali.br/",
-    "estados": [
-      "SC"
-    ],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "univasf.edu.br",
     "nome": "UNIVASF",
     "editais": 0,
@@ -5810,20 +5982,6 @@
     "situacao": "orgao_publico"
   },
   {
-    "dominio": "w2consultores.com.br",
-    "nome": "W2 Auditoria e Consultoria",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://www.w2consultores.com.br/",
-    "estados": [
-      "ES",
-      "GO",
-      "MG",
-      "MT"
-    ],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "wedoconcursos.selecao.net.br",
     "nome": "WE DO Concursos",
     "editais": 0,
@@ -5855,20 +6013,6 @@
     "estados": [
       "AP",
       "PA"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "apiceconsultoria.com",
-    "nome": "Ápice",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://apiceconsultoria.com/",
-    "estados": [
-      "PB",
-      "PE",
-      "PR",
-      "SP"
     ],
     "situacao": "reserva"
   },
