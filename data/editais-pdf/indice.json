@@ -41,12 +41,26 @@
   "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24180/?file=site/anexos/784/01%20-%20ANEXO%20I%20-%20CARGOS%20ESCOLARIDADES%20JORNADAS%20VAGAS%20E%20VENCIMENTOS.pdf",
   "sha256_8": "4ca30f68"
  },
+ "e-02f127fee524": {
+  "arquivo": "data/editais-pdf/e-02f127fee524-d24ee245.pdf",
+  "baixadoEm": "2026-11-30",
+  "bytes": 1144430,
+  "origem": "https://consulpam.com.br/arquivos/20261119_170609_EDITAL%20003.2026%20-%20JUAZEIRO%20DO%20NORTE%20-%20SA%C3%9ADE%20-%2019.11.2026%20(2).pdf",
+  "sha256_8": "d24ee245"
+ },
  "e-038e273606ac": {
   "arquivo": "data/editais-pdf/e-038e273606ac-9ce4a0d9.pdf",
   "baixadoEm": "2026-11-30",
   "bytes": 368157,
   "origem": "https://anexos-r2.selecao.net.br/uploads/820/concursos/73/anexos/174f7546-a202-43bc-a14a-bad1412803a3.pdf",
   "sha256_8": "9ce4a0d9"
+ },
+ "e-05d7581c19b6": {
+  "arquivo": "data/editais-pdf/e-05d7581c19b6-b41008d0.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 473003,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/815/concursos/128/anexos/e6c123b2-568c-4590-a834-85e22fe7f879.pdf",
+  "sha256_8": "b41008d0"
  },
  "e-065b266f5ea4": {
   "arquivo": "data/editais-pdf/e-065b266f5ea4-239e99e3.pdf",
@@ -517,6 +531,13 @@
   "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24437/?file=site/anexos/791/01%20-%20ANEXO%20I%20-%20REQUISITOS.pdf",
   "sha256_8": "87e05ef7"
  },
+ "e-419e64bc1299": {
+  "arquivo": "data/editais-pdf/e-419e64bc1299-26c41d8a.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 439202,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/779/concursos/108/anexos/cc6d88fc-6454-48c2-948b-fc8a0cbd32fa.pdf",
+  "sha256_8": "26c41d8a"
+ },
  "e-41edcf5b7129": {
   "arquivo": "data/editais-pdf/e-41edcf5b7129-f411c926.pdf",
   "baixadoEm": "2026-09-28",
@@ -950,13 +971,6 @@
   "bytes": 947400,
   "origem": "https://anexos-r2.selecao.net.br/uploads/861/concursos/3077/anexos/cbb09198-b11f-4d00-b0a9-af8714b3fe5f.pdf",
   "sha256_8": "94509deb"
- },
- "e-81b4a91637a6": {
-  "arquivo": "data/editais-pdf/e-02f127fee524-d24ee245.pdf",
-  "baixadoEm": "2026-11-30",
-  "bytes": 1144430,
-  "origem": "https://consulpam.com.br/arquivos/20261119_170609_EDITAL%20003.2026%20-%20JUAZEIRO%20DO%20NORTE%20-%20SA%C3%9ADE%20-%2019.11.2026%20(2).pdf",
-  "sha256_8": "d24ee245"
  },
  "e-826522d03e0a": {
   "arquivo": "data/editais-pdf/e-826522d03e0a-13c103b8.pdf",
@@ -1566,6 +1580,13 @@
   "bytes": 957837,
   "origem": "https://www.legatus.org.br/concursos/3274/download/",
   "sha256_8": "c2fc7202"
+ },
+ "e-e2ddb02d2f2d": {
+  "arquivo": "data/editais-pdf/e-e2ddb02d2f2d-a2a0aae4.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 792235,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/861/concursos/3074/anexos/2a4ca8ab-8699-44c1-96b1-f864f66b0d4e.pdf",
+  "sha256_8": "a2a0aae4"
  },
  "e-e34507088b17": {
   "arquivo": "data/editais-pdf/e-e34507088b17-8256a9df.pdf",

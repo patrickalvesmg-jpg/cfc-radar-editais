@@ -946,5 +946,47 @@
     "cargo": "Técnico Em Contabilidade",
     "motivo": "rotina diária: Duplicado de e-e3953f021d85 (mesmo cargo e concurso de Vera Cruz/RS). O salário R$ 8.487,00 dele está errado: o do Técnico em Contabilidade no edital é R$ 6.879,00.",
     "em": "2026-12-09"
+  },
+  "e-81b4a91637a6": {
+    "orgao": "Prefeitura de Juazeiro do Norte",
+    "cargo": "Contador",
+    "motivo": "cadastro corrigido na verificação de 09/12/2026; agora é e-02f127fee524",
+    "em": "2026-12-09"
+  },
+  "e-d3e550e5460c": {
+    "orgao": "UNC - Universidade do Contestado",
+    "cargo": "Professor - Contabilidade Governamental",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-09"
+  },
+  "e-edf4c9671fc9": {
+    "orgao": "UFMT - Universidade Federal de Mato Grosso",
+    "cargo": "Professor - Ciências Contábeis",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-09"
+  },
+  "e-925f4dc4c300": {
+    "orgao": "Prefeitura de Italva",
+    "cargo": "Fiscal De Tributos",
+    "motivo": "rotina diária: mesmo concurso (Edital 01/2026 Italva, Instituto Ação) com inscrição prorrogada para 29/12/2026 no edital retificado; o card e-117217fe9f2a (Fiscal de Tributos, fim 29/12, R$ 5.787,60) cobre o mesmo cargo",
+    "em": "2026-12-09"
+  },
+  "e-02a21de48998": {
+    "orgao": "Prefeitura de Italva",
+    "cargo": "Auditor De Controle Interno",
+    "motivo": "rotina diária: mesmo concurso (Edital 01/2026 Italva, Instituto Ação) com inscrição prorrogada para 29/12/2026 no edital retificado; o card e-7093bfaca298 (Auditor de Controle Interno, fim 29/12, R$ 7.314,95) cobre o mesmo cargo",
+    "em": "2026-12-09"
+  },
+  "e-419e64bc1299": {
+    "orgao": "Prefeitura Municipal de Guiratinga",
+    "cargo": "Contabilidade",
+    "em": "2026-12-09",
+    "motivo": "duplicado de e-3fb79ba10757 (Técnico em Contabilidade, edital 002/2026 Selecon, já no ar)"
+  },
+  "e-8631e34aa7cb": {
+    "orgao": "Prefeitura",
+    "cargo": "Técnico Em Contabilidade",
+    "em": "2026-12-09",
+    "motivo": "id refeito com a cidade preenchida: e-986b6420f399"
   }
 }
