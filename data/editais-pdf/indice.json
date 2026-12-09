@@ -127,7 +127,7 @@
  },
  "e-117217fe9f2a": {
   "arquivo": "data/editais-pdf/e-117217fe9f2a-1509c58f.pdf",
-  "baixadoEm": "2026-12-07",
+  "baixadoEm": "2026-12-09",
   "bytes": 1692139,
   "origem": "https://anexos-r2.selecao.net.br/uploads/13/concursos/66/anexos/4fd3a0ef-8c6b-426f-9985-1e540786b6fc.pdf",
   "sha256_8": "1509c58f"
@@ -230,6 +230,13 @@
   "origem": "https://www.epts.com.br/concursos/funcabes_2026_04/assets/files/pub/edital-de-abertura-462e2277.pdf",
   "sha256_8": "4b46b38e"
  },
+ "e-1cbe4e248a4f": {
+  "arquivo": "data/editais-pdf/e-1cbe4e248a4f-76c97eee.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 774929,
+  "origem": "https://www.legatus.org.br/concursos/3343/download/",
+  "sha256_8": "76c97eee"
+ },
  "e-1d28f00b0abc": {
   "arquivo": "data/editais-pdf/e-1d28f00b0abc-a00ddc86.pdf",
   "baixadoEm": "2026-11-30",
@@ -327,6 +334,13 @@
   "bytes": 385853,
   "origem": "https://s3.amazonaws.com/sgs.institutoideap.com.br/camara-municipal-de-rio-piracicaba/1/1-2026/anexos/anexos--edital-concurso-publico-01-2026--camara-municipal-de-rio-piracicaba.pdf",
   "sha256_8": "fca85c7e"
+ },
+ "e-2b5ae0b2ed11": {
+  "arquivo": "data/editais-pdf/e-2b5ae0b2ed11-76c97eee.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 774929,
+  "origem": "https://www.legatus.org.br/concursos/3343/download/",
+  "sha256_8": "76c97eee"
  },
  "e-2beda1732b18": {
   "arquivo": "data/editais-pdf/e-2beda1732b18-36993f7f.pdf",
@@ -706,6 +720,13 @@
   "origem": "https://cetredeneoconcursos.com.br/Concursos_PDF/105_Concurso/105_EditalA.pdf",
   "sha256_8": "00842df7"
  },
+ "e-5d31c3c9b8f4": {
+  "arquivo": "data/editais-pdf/e-5d31c3c9b8f4-1538d9d3.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 1148328,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/194/anexos/6551624d-b637-43e3-938c-f004696b407d.pdf",
+  "sha256_8": "1538d9d3"
+ },
  "e-5d778ee13592": {
   "arquivo": "data/editais-pdf/e-5d778ee13592-8c1f270e.pdf",
   "baixadoEm": "2026-11-30",
@@ -756,11 +777,11 @@
   "sha256_8": "e11b7f3e"
  },
  "e-64c20b4f696f": {
-  "arquivo": "data/editais-pdf/e-c97abc1c62e0-d31cdd82.pdf",
-  "baixadoEm": "2026-12-07",
-  "bytes": 525442,
-  "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261204182153_834.pdf",
-  "sha256_8": "d31cdd82"
+  "arquivo": "data/editais-pdf/e-64c20b4f696f-d3b1f075.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 796913,
+  "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
+  "sha256_8": "d3b1f075"
  },
  "e-64c8c6185c27": {
   "arquivo": "data/editais-pdf/e-64c8c6185c27-1538d9d3.pdf",
@@ -799,17 +820,17 @@
  },
  "e-6a88643595c9": {
   "arquivo": "data/editais-pdf/e-6a88643595c9-f2d14d6b.pdf",
-  "baixadoEm": "2026-12-07",
+  "baixadoEm": "2026-12-09",
   "bytes": 685480,
   "origem": "https://dhg1h5j42swfq.cloudfront.net/2026/11/05115526/edital-concurso-cachoeiro-de-itapemirim-2026-estrategia-concursos.pdf",
   "sha256_8": "f2d14d6b"
  },
  "e-6ad0740a2c03": {
-  "arquivo": "data/editais-pdf/e-77ea5bdc7f20-d31cdd82.pdf",
-  "baixadoEm": "2026-12-07",
-  "bytes": 525442,
-  "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261204182153_834.pdf",
-  "sha256_8": "d31cdd82"
+  "arquivo": "data/editais-pdf/e-6ad0740a2c03-d3b1f075.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 796913,
+  "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
+  "sha256_8": "d3b1f075"
  },
  "e-6c4486b6e77f": {
   "arquivo": "data/editais-pdf/e-6c4486b6e77f-7b99c837.pdf",
@@ -834,7 +855,7 @@
  },
  "e-7093bfaca298": {
   "arquivo": "data/editais-pdf/e-7093bfaca298-1509c58f.pdf",
-  "baixadoEm": "2026-12-07",
+  "baixadoEm": "2026-12-09",
   "bytes": 1692139,
   "origem": "https://anexos-r2.selecao.net.br/uploads/13/concursos/66/anexos/4fd3a0ef-8c6b-426f-9985-1e540786b6fc.pdf",
   "sha256_8": "1509c58f"
@@ -915,6 +936,13 @@
   "bytes": 894785,
   "origem": "https://anexos-r2.selecao.net.br/uploads/617/concursos/139/anexos/966f6752-0a9e-49fd-a39b-a306796f5ab8.pdf",
   "sha256_8": "47053daf"
+ },
+ "e-81041786fc54": {
+  "arquivo": "data/editais-pdf/e-81041786fc54-25894fc6.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 3754553,
+  "origem": "https://sctreinamentos.selecao.site/arquivo.php?file=edital/1/817/b8db7a96735344b419da9c66a142398e.pdf",
+  "sha256_8": "25894fc6"
  },
  "e-8159966c20e1": {
   "arquivo": "data/editais-pdf/e-8159966c20e1-94509deb.pdf",
@@ -1023,7 +1051,7 @@
  },
  "e-8fc716821b6e": {
   "arquivo": "data/editais-pdf/e-8fc716821b6e-f2cc46dc.pdf",
-  "baixadoEm": "2026-12-07",
+  "baixadoEm": "2026-12-09",
   "bytes": 1194299,
   "origem": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2579/b73f7a90809b1cfba69f96a8d494b10a.pdf",
   "sha256_8": "f2cc46dc"
@@ -1246,11 +1274,11 @@
   "sha256_8": "38a31189"
  },
  "e-adc41ae29d90": {
-  "arquivo": "data/editais-pdf/e-dcf52f6f2ab6-736bbb13.pdf",
-  "baixadoEm": "2026-12-07",
-  "bytes": 258055,
-  "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261204182153_834.pdf",
-  "sha256_8": "736bbb13"
+  "arquivo": "data/editais-pdf/e-adc41ae29d90-d3b1f075.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 796913,
+  "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
+  "sha256_8": "d3b1f075"
  },
  "e-aee066034291": {
   "arquivo": "data/editais-pdf/e-aee066034291-e1d29dbc.pdf",
@@ -1420,6 +1448,13 @@
   "origem": "https://dodf.df.gov.br/dodf/jornal/visualizar-pdf?pasta=2024|12_Dezembro|DODF%20246%2026-12-2024|&arquivo=DODF%20246%2026-12-2024%20INTEGRA.pdf#page=2",
   "sha256_8": "ba826e65"
  },
+ "e-c47dc9837320": {
+  "arquivo": "data/editais-pdf/e-c47dc9837320-a70e4a4f.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 831834,
+  "origem": "https://institutolegalle.org.br/arquivo.php?file=edital/1/93/6792749ddd373d9cb8bf09b38d7c8c84.pdf",
+  "sha256_8": "a70e4a4f"
+ },
  "e-c667b07d11de": {
   "arquivo": "data/editais-pdf/e-c667b07d11de-15ec8a25.pdf",
   "baixadoEm": "2026-11-30",
@@ -1450,7 +1485,7 @@
  },
  "e-cf7645134f7b": {
   "arquivo": "data/editais-pdf/e-cf7645134f7b-931652ed.pdf",
-  "baixadoEm": "2026-12-07",
+  "baixadoEm": "2026-12-09",
   "bytes": 229209,
   "origem": "https://anexos-r2.selecao.net.br/uploads/846/concursos/35/anexos/c150d81c-eb75-46a8-8273-e0d336e06b62.pdf",
   "sha256_8": "931652ed"
@@ -1539,6 +1574,13 @@
   "origem": "https://anexos-r2.selecao.net.br/uploads/797/concursos/192/anexos/dda41dc8-0fac-4368-9894-1baf8a5456d3.pdf",
   "sha256_8": "8256a9df"
  },
+ "e-e3953f021d85": {
+  "arquivo": "data/editais-pdf/e-e3953f021d85-a70e4a4f.pdf",
+  "baixadoEm": "2026-12-09",
+  "bytes": 831834,
+  "origem": "https://institutolegalle.org.br/arquivo.php?file=edital/1/93/6792749ddd373d9cb8bf09b38d7c8c84.pdf",
+  "sha256_8": "a70e4a4f"
+ },
  "e-e5f7573e461c": {
   "arquivo": "data/editais-pdf/e-e5f7573e461c-2b85e680.pdf",
   "baixadoEm": "2026-11-30",
@@ -1618,7 +1660,7 @@
  },
  "e-f1756b57afc5": {
   "arquivo": "data/editais-pdf/e-f1756b57afc5-2a27589a.pdf",
-  "baixadoEm": "2026-12-07",
+  "baixadoEm": "2026-12-09",
   "bytes": 1330131,
   "origem": "https://anexos-r2.selecao.net.br/uploads/875/concursos/4/anexos/f83e8ee7-eba4-4239-9210-31d0717543e5.pdf",
   "sha256_8": "2a27589a"
@@ -1646,7 +1688,7 @@
  },
  "e-f5faec0ab3b0": {
   "arquivo": "data/editais-pdf/e-f5faec0ab3b0-931652ed.pdf",
-  "baixadoEm": "2026-12-07",
+  "baixadoEm": "2026-12-09",
   "bytes": 229209,
   "origem": "https://anexos-r2.selecao.net.br/uploads/846/concursos/35/anexos/c150d81c-eb75-46a8-8273-e0d336e06b62.pdf",
   "sha256_8": "931652ed"
@@ -1688,9 +1730,9 @@
  },
  "e-fac24dfe3f32": {
   "arquivo": "data/editais-pdf/e-fac24dfe3f32-931652ed.pdf",
-  "baixadoEm": "2026-12-07",
+  "baixadoEm": "2026-12-09",
   "bytes": 229209,
-  "origem": "https://anexos-r2.selecao.net.br/uploads/846/concursos/35/anexos/f125e09a-36f9-4955-8a35-c40f99fc93fa.pdf",
+  "origem": "https://anexos-r2.selecao.net.br/uploads/846/concursos/35/anexos/c150d81c-eb75-46a8-8273-e0d336e06b62.pdf",
   "sha256_8": "931652ed"
  },
  "e-fb1e8670371d": {

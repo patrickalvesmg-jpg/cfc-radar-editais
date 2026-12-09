@@ -904,5 +904,47 @@
     "cargo": "Analista De Apoio À Assistência Judiciária - Contabilidade",
     "motivo": "removido na conferência do Patrick",
     "em": "2026-12-07"
+  },
+  "e-93c5fc7ca340": {
+    "orgao": "UEMA - Universidade Estadual do Maranhão",
+    "cargo": "Professor Substituto - Administração Pública, Área De Contabilidade E Finanças Públicas",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-09"
+  },
+  "e-00a03da72ec9": {
+    "orgao": "Prefeitura de Divinolândia",
+    "cargo": "Contador",
+    "motivo": "rotina diária: Duplicado do card já no ar e-946bdf0a66c7 (Contador de Divinolândia, R$ 5.409,10, CR, inscrições até 30/12/2026). Este item traz R$ 7.261,87 (teto da matéria) e fim 04/01/2027, que não valem para o cargo.",
+    "em": "2026-12-09"
+  },
+  "e-09091a9d2e4d": {
+    "orgao": "Município de Vera Cruz",
+    "cargo": "Contabilidade",
+    "motivo": "rotina diária: Nome genérico que não é cargo do edital de Vera Cruz/RS (417/2026). Os cargos contábeis do edital são Auditor de Controle Interno e Técnico em Contabilidade, já cobertos por outros itens.",
+    "em": "2026-12-09"
+  },
+  "e-05730da5505d": {
+    "orgao": "Município de Vera Cruz",
+    "cargo": "Contábeis",
+    "motivo": "rotina diária: Nome genérico que não é cargo do edital de Vera Cruz/RS (417/2026). Os cargos contábeis do edital são Auditor de Controle Interno e Técnico em Contabilidade, já cobertos por outros itens.",
+    "em": "2026-12-09"
+  },
+  "e-abe399bf6c9a": {
+    "orgao": "Município de Vera Cruz",
+    "cargo": "Controle Interno",
+    "motivo": "rotina diária: Nome genérico que não é cargo do edital de Vera Cruz/RS (417/2026). Os cargos contábeis do edital são Auditor de Controle Interno e Técnico em Contabilidade, já cobertos por outros itens.",
+    "em": "2026-12-09"
+  },
+  "e-f93cb7406a99": {
+    "orgao": "Prefeitura de Vera Cruz e Câmara de Vereadores",
+    "cargo": "Auditor De Controle Interno",
+    "motivo": "rotina diária: Duplicado de e-c47dc9837320 (mesmo cargo e concurso de Vera Cruz/RS, edital 417/2026), que vai no lugar.",
+    "em": "2026-12-09"
+  },
+  "e-c8c902d59b20": {
+    "orgao": "Prefeitura de Vera Cruz e Câmara de Vereadores",
+    "cargo": "Técnico Em Contabilidade",
+    "motivo": "rotina diária: Duplicado de e-e3953f021d85 (mesmo cargo e concurso de Vera Cruz/RS). O salário R$ 8.487,00 dele está errado: o do Técnico em Contabilidade no edital é R$ 6.879,00.",
+    "em": "2026-12-09"
   }
 }
