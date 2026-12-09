@@ -329,6 +329,12 @@ export async function carregarEditais(){
   return todos.filter(e => {
     if(e.status === 'encerrado') return false;
 
+    // Só vai para a tela o que foi conferido no edital (09/12/2026).
+    // A rotina diária publica o arquivo inteiro todo dia, e nele ficam
+    // também os capturados que ainda esperam conferência: sem este
+    // filtro, um salário não conferido iria ao ar junto.
+    if(e.revisado !== true) return false;
+
     // Prazo vencido conta como encerrado mesmo que o status não tenha
     // sido recalculado ainda — foi o que deixou 4 editais vencidos
     // aparecendo como "encerrando".
