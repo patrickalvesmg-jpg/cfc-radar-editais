@@ -76,6 +76,13 @@
   "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24437/?file=site/anexos/791/01%20-%20ANEXO%20I%20-%20REQUISITOS.pdf",
   "sha256_8": "87e05ef7"
  },
+ "e-0870f68628e7": {
+  "arquivo": "data/editais-pdf/e-0870f68628e7-c6b0ccad.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 913403,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2636/anexos/802c15ab-86f7-47b8-9f1b-e41ecb95e105.pdf",
+  "sha256_8": "c6b0ccad"
+ },
  "e-087c938eb916": {
   "arquivo": "data/editais-pdf/e-087c938eb916-13a100e9.pdf",
   "baixadoEm": "2026-11-30",
@@ -257,6 +264,13 @@
   "bytes": 354396,
   "origem": "https://anexos-r2.selecao.net.br/uploads/745/concursos/59/anexos/08d08b15-91f2-417a-b7e8-d6cf38f7b64b.pdf",
   "sha256_8": "a00ddc86"
+ },
+ "e-1db648fe8d9e": {
+  "arquivo": "data/editais-pdf/e-1db648fe8d9e-33ef00ab.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 900290,
+  "origem": "https://www.consulpam.com.br/arquivos/20261209_140114_EDITAL%20001.2026%20-%20S%C3%83O%20MATEUS%20DO%20MARANH%C3%83O%20-%20CARGOS%20GERAIS%20-%2009.12.2026.pdf",
+  "sha256_8": "33ef00ab"
  },
  "e-1e73feb752a7": {
   "arquivo": "data/editais-pdf/e-1e73feb752a7-525e0d68.pdf",
@@ -496,6 +510,13 @@
   "origem": "https://www.concursosfcc.com.br/concursos/banes226/edital_01-2027_-_banestes_revisado_10_11_2026.docx.pdf",
   "sha256_8": "6dd9fa95"
  },
+ "e-3bc171ef94bd": {
+  "arquivo": "data/editais-pdf/e-3bc171ef94bd-a7b16b7d.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 1039120,
+  "origem": "https://cdnsite.institutoconsulplan.org.br/concursos/1305/b2b8f7a304f94306989a2e97c076dd52.pdf",
+  "sha256_8": "a7b16b7d"
+ },
  "e-3bde63443829": {
   "arquivo": "data/editais-pdf/e-3bde63443829-80fc4a81.pdf",
   "baixadoEm": "2026-11-30",
@@ -692,6 +713,13 @@
   "origem": "https://cdn.cebraspe.org.br/concursos/sefaz_al_26/arquivos/BCC5FB85FDED7931F46C44BF209ABD7F3D660AB0C9ED5B06CDA483EC7A42F3E7.pdf",
   "sha256_8": "a051ed38"
  },
+ "e-548270d0e08a": {
+  "arquivo": "data/editais-pdf/e-548270d0e08a-33ef00ab.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 900290,
+  "origem": "https://www.consulpam.com.br/arquivos/20261209_140114_EDITAL%20001.2026%20-%20S%C3%83O%20MATEUS%20DO%20MARANH%C3%83O%20-%20CARGOS%20GERAIS%20-%2009.12.2026.pdf",
+  "sha256_8": "33ef00ab"
+ },
  "e-548bea0f08da": {
   "arquivo": "data/editais-pdf/e-548bea0f08da-e947044e.pdf",
   "baixadoEm": "2026-11-30",
@@ -799,7 +827,7 @@
  },
  "e-64c20b4f696f": {
   "arquivo": "data/editais-pdf/e-64c20b4f696f-d3b1f075.pdf",
-  "baixadoEm": "2026-12-09",
+  "baixadoEm": "2026-12-10",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -841,14 +869,14 @@
  },
  "e-6a88643595c9": {
   "arquivo": "data/editais-pdf/e-6a88643595c9-f2d14d6b.pdf",
-  "baixadoEm": "2026-12-09",
+  "baixadoEm": "2026-12-10",
   "bytes": 685480,
   "origem": "https://dhg1h5j42swfq.cloudfront.net/2026/11/05115526/edital-concurso-cachoeiro-de-itapemirim-2026-estrategia-concursos.pdf",
   "sha256_8": "f2d14d6b"
  },
  "e-6ad0740a2c03": {
   "arquivo": "data/editais-pdf/e-6ad0740a2c03-d3b1f075.pdf",
-  "baixadoEm": "2026-12-09",
+  "baixadoEm": "2026-12-10",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -1065,7 +1093,7 @@
  },
  "e-8fc716821b6e": {
   "arquivo": "data/editais-pdf/e-8fc716821b6e-f2cc46dc.pdf",
-  "baixadoEm": "2026-12-09",
+  "baixadoEm": "2026-12-10",
   "bytes": 1194299,
   "origem": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2579/b73f7a90809b1cfba69f96a8d494b10a.pdf",
   "sha256_8": "f2cc46dc"
@@ -1083,6 +1111,13 @@
   "bytes": 453156,
   "origem": "https://cdnsite.institutoconsulplan.org.br/concursos/1341/10312a8051334aab9ce6c5fca0589b45.pdf",
   "sha256_8": "3122169c"
+ },
+ "e-91ef8845d5d0": {
+  "arquivo": "data/editais-pdf/e-91ef8845d5d0-abd3e311.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 869181,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/797/concursos/176/anexos/1849c963-1be8-4279-aaae-c40c81f943be.pdf",
+  "sha256_8": "abd3e311"
  },
  "e-925f4dc4c300": {
   "arquivo": "data/editais-pdf/e-925f4dc4c300-75a36193.pdf",
@@ -1118,6 +1153,13 @@
   "bytes": 1025692,
   "origem": "https://anexos-r2.selecao.net.br/uploads/807/concursos/35/anexos/b38f0f4f-065c-46de-b786-4c9f5c59850b.pdf",
   "sha256_8": "9435180f"
+ },
+ "e-960056f3707d": {
+  "arquivo": "data/editais-pdf/e-960056f3707d-112fcdd4.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 646141,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/828/concursos/103/anexos/3fa99f39-edb1-4722-817b-929ae6abb478.pdf",
+  "sha256_8": "112fcdd4"
  },
  "e-9715bfcdbf61": {
   "arquivo": "data/editais-pdf/e-9715bfcdbf61-e36e820a.pdf",
@@ -1168,6 +1210,13 @@
   "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24388/?file=site/anexos/758/00%20-%20EDITAL%20N%BA%2001-2026%20-%20%20CONCURSO%20C%C2MARA%20DE%20LAJINHA-MG%2030%20dias.pdf",
   "sha256_8": "cb6aa379"
  },
+ "e-9c6a4fbad3c6": {
+  "arquivo": "data/editais-pdf/e-9c6a4fbad3c6-4204ef33.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 836577,
+  "origem": "https://www.consulpam.com.br/arquivos/20261116_170019_EDITAL%20001.2026%20-%20MOREILANDIA%20-%20CARGOS%20GERAIS.pdf",
+  "sha256_8": "4204ef33"
+ },
  "e-9d4da856f4d0": {
   "arquivo": "data/editais-pdf/e-9d4da856f4d0-87e05ef7.pdf",
   "baixadoEm": "2026-11-30",
@@ -1195,6 +1244,13 @@
   "bytes": 174458,
   "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/23893/?file=site/anexos/747/01%20-%20ANEXO%20I%20-REQUISITO_JORNADA_VAGA_VENCIMENTO.pdf",
   "sha256_8": "cadf4709"
+ },
+ "e-9f93af80d17c": {
+  "arquivo": "data/editais-pdf/e-9f93af80d17c-4204ef33.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 836577,
+  "origem": "https://www.consulpam.com.br/arquivos/20261116_170019_EDITAL%20001.2026%20-%20MOREILANDIA%20-%20CARGOS%20GERAIS.pdf",
+  "sha256_8": "4204ef33"
  },
  "e-a1919fbf7bb5": {
   "arquivo": "data/editais-pdf/e-a1919fbf7bb5-cc3c8e68.pdf",
@@ -1258,6 +1314,13 @@
   "bytes": 196840,
   "origem": "https://anexos-r2.selecao.net.br/uploads/763/concursos/106/anexos/55287c13-ed08-429e-bf7b-6110ed75b171.pdf",
   "sha256_8": "ae19bae5"
+ },
+ "e-a9ed6da110ce": {
+  "arquivo": "data/editais-pdf/e-a9ed6da110ce-a7b16b7d.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 1039120,
+  "origem": "https://cdnsite.institutoconsulplan.org.br/concursos/1305/b2b8f7a304f94306989a2e97c076dd52.pdf",
+  "sha256_8": "a7b16b7d"
  },
  "e-ab03bc964802": {
   "arquivo": "data/editais-pdf/e-ab03bc964802-fee6b996.pdf",
@@ -1630,6 +1693,13 @@
   "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24437/?file=site/anexos/791/01%20-%20ANEXO%20I%20-%20REQUISITOS.pdf",
   "sha256_8": "87e05ef7"
  },
+ "e-e81bc4d0ef34": {
+  "arquivo": "data/editais-pdf/e-e81bc4d0ef34-226fb593.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 889958,
+  "origem": "https://ibade.selecao.site/arquivo.php?file=edital/1/130/3a6a4be6ab31f83004a20d3ac25b3e90.pdf",
+  "sha256_8": "226fb593"
+ },
  "e-e8877a9d073b": {
   "arquivo": "data/editais-pdf/e-e8877a9d073b-57889170.pdf",
   "baixadoEm": "2026-11-30",
@@ -1665,6 +1735,13 @@
   "origem": "https://fenix.selecao.site/arquivo.php?file=edital/1/134/276274b43c1d43e118d30b413ef8a73b.pdf",
   "sha256_8": "e1d29dbc"
  },
+ "e-ee52a56e2187": {
+  "arquivo": "data/editais-pdf/e-ee52a56e2187-33ef00ab.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 900290,
+  "origem": "https://www.consulpam.com.br/arquivos/20261209_140114_EDITAL%20001.2026%20-%20S%C3%83O%20MATEUS%20DO%20MARANH%C3%83O%20-%20CARGOS%20GERAIS%20-%2009.12.2026.pdf",
+  "sha256_8": "33ef00ab"
+ },
  "e-eeec5d6968f5": {
   "arquivo": "data/editais-pdf/e-eeec5d6968f5-fe2f7cc3.pdf",
   "baixadoEm": "2026-12-07",
@@ -1681,10 +1758,17 @@
  },
  "e-f1756b57afc5": {
   "arquivo": "data/editais-pdf/e-f1756b57afc5-2a27589a.pdf",
-  "baixadoEm": "2026-12-09",
+  "baixadoEm": "2026-12-10",
   "bytes": 1330131,
   "origem": "https://anexos-r2.selecao.net.br/uploads/875/concursos/4/anexos/f83e8ee7-eba4-4239-9210-31d0717543e5.pdf",
   "sha256_8": "2a27589a"
+ },
+ "e-f2026461d223": {
+  "arquivo": "data/editais-pdf/e-f2026461d223-c6b0ccad.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 913403,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2636/anexos/802c15ab-86f7-47b8-9f1b-e41ecb95e105.pdf",
+  "sha256_8": "c6b0ccad"
  },
  "e-f29dfb86a875": {
   "arquivo": "data/editais-pdf/e-f29dfb86a875-3f283d02.pdf",
@@ -1748,6 +1832,13 @@
   "bytes": 555200,
   "origem": "https://anexos-r2.selecao.net.br/uploads/722/concursos/64/anexos/a6c6c844-2dd4-45d8-af65-55839a30f11e.pdf",
   "sha256_8": "08598933"
+ },
+ "e-fa910ab78e0c": {
+  "arquivo": "data/editais-pdf/e-fa910ab78e0c-abd3e311.pdf",
+  "baixadoEm": "2026-12-10",
+  "bytes": 869181,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/797/concursos/176/anexos/1849c963-1be8-4279-aaae-c40c81f943be.pdf",
+  "sha256_8": "abd3e311"
  },
  "e-fac24dfe3f32": {
   "arquivo": "data/editais-pdf/e-fac24dfe3f32-931652ed.pdf",
