@@ -1018,5 +1018,11 @@
     "cargo": "Técnico Orçamentário",
     "motivo": "rotina diária: Processo seletivo temporário (contratações temporárias 2027) da Secretaria de Educação de Sete Lagoas, sem salário e sem edital oficial conferido; inscrição gravada termina hoje (10/12/2026). Cargo de nome não contábil e sem exigência de Ciências Contábeis comprovada.",
     "em": "2026-12-10"
+  },
+  "e-946bdf0a66c7": {
+    "orgao": "Prefeitura de Divinolândia",
+    "cargo": "Contador",
+    "motivo": "cadastro corrigido na verificação de 11/12/2026; agora é e-00a03da72ec9",
+    "em": "2026-12-11"
   }
 }

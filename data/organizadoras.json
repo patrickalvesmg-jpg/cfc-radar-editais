@@ -33,7 +33,7 @@
   {
     "dominio": "objetivas.com.br",
     "nome": "Objetiva Concursos",
-    "editais": 15,
+    "editais": 17,
     "fontePrimaria": false,
     "site": "https://objetivas.com.br/",
     "estados": [
@@ -48,6 +48,33 @@
       "SC",
       "SE",
       "SP"
+    ],
+    "situacao": "em_uso"
+  },
+  {
+    "dominio": "consulpam.com.br",
+    "nome": "Consulpam",
+    "editais": 12,
+    "fontePrimaria": false,
+    "site": "https://consulpam.com.br/",
+    "estados": [
+      "BA",
+      "CE",
+      "DF",
+      "GO",
+      "MA",
+      "MG",
+      "PA",
+      "PB",
+      "PE",
+      "PI",
+      "PR",
+      "RJ",
+      "RN",
+      "RS",
+      "SC",
+      "SP",
+      "TO"
     ],
     "situacao": "em_uso"
   },
@@ -150,33 +177,6 @@
       "TO"
     ],
     "situacao": "reserva"
-  },
-  {
-    "dominio": "consulpam.com.br",
-    "nome": "Consulpam",
-    "editais": 11,
-    "fontePrimaria": false,
-    "site": "https://consulpam.com.br/",
-    "estados": [
-      "BA",
-      "CE",
-      "DF",
-      "GO",
-      "MA",
-      "MG",
-      "PA",
-      "PB",
-      "PE",
-      "PI",
-      "PR",
-      "RJ",
-      "RN",
-      "RS",
-      "SC",
-      "SP",
-      "TO"
-    ],
-    "situacao": "em_uso"
   },
   {
     "dominio": "cotec.fadenor.com.br",
@@ -644,15 +644,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "igeduc.org.br",
-    "nome": "Igeduc",
-    "editais": 4,
-    "fontePrimaria": false,
-    "site": "https://igeduc.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutodom.com",
     "nome": "Instituto DOM",
     "editais": 4,
@@ -1082,6 +1073,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "ibade.selecao.site",
+    "nome": "IBADE",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://ibade.selecao.site/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "icap-to.com.br",
     "nome": "ICAP",
     "editais": 2,
@@ -1115,6 +1115,15 @@
     "editais": 2,
     "fontePrimaria": false,
     "site": "https://igecap.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "igeduc.org.br",
+    "nome": "Igeduc",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://igeduc.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1707,15 +1716,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "ibade.selecao.site",
-    "nome": "IBADE",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://ibade.selecao.site/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "idecan.org.br",
     "nome": "IDECAN",
     "editais": 1,
@@ -1835,6 +1835,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://inbraedem.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutodom.selecao.net.br",
+    "nome": "Institutodom",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutodom.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2157,6 +2166,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://ps-adm-871.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "ribeiroamaral.com.br",
+    "nome": "Ribeiroamaral",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://ribeiroamaral.com.br/",
     "estados": [],
     "situacao": "reserva"
   },
