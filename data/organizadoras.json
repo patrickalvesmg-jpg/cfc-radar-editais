@@ -2,7 +2,7 @@
   {
     "dominio": "ibgpconcursos.com.br",
     "nome": "IBGP Concursos",
-    "editais": 29,
+    "editais": 34,
     "fontePrimaria": false,
     "site": "https://ibgpconcursos.com.br/",
     "estados": [
@@ -47,6 +47,24 @@
       "RS",
       "SC",
       "SE",
+      "SP"
+    ],
+    "situacao": "em_uso"
+  },
+  {
+    "dominio": "access.org.br",
+    "nome": "Instituto Access",
+    "editais": 16,
+    "fontePrimaria": true,
+    "site": "https://concursos.access.org.br/",
+    "estados": [
+      "ES",
+      "MG",
+      "PE",
+      "PI",
+      "PR",
+      "RJ",
+      "SC",
       "SP"
     ],
     "situacao": "em_uso"
@@ -197,24 +215,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "access.org.br",
-    "nome": "Instituto Access",
-    "editais": 11,
-    "fontePrimaria": true,
-    "site": "https://concursos.access.org.br/",
-    "estados": [
-      "ES",
-      "MG",
-      "PE",
-      "PI",
-      "PR",
-      "RJ",
-      "SC",
-      "SP"
-    ],
-    "situacao": "em_uso"
-  },
-  {
     "dominio": "legalleconcursos.com.br",
     "nome": "Legalle Concursos",
     "editais": 11,
@@ -266,6 +266,19 @@
       "RJ",
       "RO",
       "SC",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "avancasp.org.br",
+    "nome": "AvançaSP",
+    "editais": 8,
+    "fontePrimaria": true,
+    "site": "https://www.avancasp.org.br/",
+    "estados": [
+      "MG",
+      "RJ",
       "SP"
     ],
     "situacao": "reserva"
@@ -340,19 +353,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "avancasp.org.br",
-    "nome": "AvançaSP",
-    "editais": 7,
-    "fontePrimaria": true,
-    "site": "https://www.avancasp.org.br/",
-    "estados": [
-      "MG",
-      "RJ",
-      "SP"
-    ],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "inepam.org.br",
     "nome": "INEPAM",
     "editais": 7,
@@ -367,6 +367,15 @@
     "editais": 7,
     "fontePrimaria": false,
     "site": "https://institutoibepp.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "selecon-mt.selecao.net.br",
+    "nome": "Selecon mt",
+    "editais": 7,
+    "fontePrimaria": false,
+    "site": "https://selecon-mt.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -430,15 +439,6 @@
     "editais": 6,
     "fontePrimaria": false,
     "site": "https://sctreinamentos.selecao.site/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "selecon-mt.selecao.net.br",
-    "nome": "Selecon mt",
-    "editais": 6,
-    "fontePrimaria": false,
-    "site": "https://selecon-mt.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -699,6 +699,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "institutovicentenelson.com.br",
+    "nome": "Instituto Vicente Nelson",
+    "editais": 4,
+    "fontePrimaria": false,
+    "site": "https://institutovicentenelson.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutoibed.org",
     "nome": "Institutoibed",
     "editais": 4,
@@ -872,15 +881,6 @@
     "estados": [
       "MT"
     ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "institutovicentenelson.com.br",
-    "nome": "Instituto Vicente Nelson",
-    "editais": 3,
-    "fontePrimaria": false,
-    "site": "https://institutovicentenelson.com.br/",
-    "estados": [],
     "situacao": "reserva"
   },
   {
@@ -1207,6 +1207,15 @@
     "editais": 2,
     "fontePrimaria": false,
     "site": "https://institutoverbena.ufg.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "ps-adm-871.selecao.net.br",
+    "nome": "Ps adm 871",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://ps-adm-871.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1621,6 +1630,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "funatec.org.br",
+    "nome": "Funatec",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://funatec.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "funcamp.unicamp.br",
     "nome": "Funcamp",
     "editais": 1,
@@ -1902,20 +1920,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.selecao.net.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.org.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.selecao.net.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1943,6 +1961,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutounique.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "ipge.selecao.net.br",
+    "nome": "IPGE",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://ipge.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2120,20 +2147,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "processoseletivo.igesdf.org.br",
-    "nome": "Processoseletivo",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://processoseletivo.igesdf.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "processoseletivo.torres.rs.gov.br",
     "nome": "Processoseletivo",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://processoseletivo.torres.rs.gov.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "processoseletivo.igesdf.org.br",
+    "nome": "Processoseletivo",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://processoseletivo.igesdf.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2157,15 +2184,6 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://ps-adm-852.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "ps-adm-871.selecao.net.br",
-    "nome": "Ps adm 871",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://ps-adm-871.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },

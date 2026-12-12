@@ -1024,5 +1024,35 @@
     "cargo": "Contador",
     "motivo": "cadastro corrigido na verificação de 11/12/2026; agora é e-00a03da72ec9",
     "em": "2026-12-11"
+  },
+  "e-4f69e242f8c8": {
+    "orgao": "UNC - Universidade do Contestado",
+    "cargo": "Professor - Contabilidade Governamental",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-12"
+  },
+  "e-7779eb3c5fc7": {
+    "orgao": "Prefeitura Municipal de Birigui",
+    "cargo": "Contabilidade Cadastro De Reserva Técnico",
+    "motivo": "rotina diária: duplicado de e-6fad88cee1ea (mesmo cargo Técnico em Contabilidade do Edital 220/2026 de Birigui, só com outro nome e sem salário)",
+    "em": "2026-12-12"
+  },
+  "e-4a4b1bb91153": {
+    "orgao": "PREFEITURA MUNICIPAL DE LANDRI SALES",
+    "cargo": "Contador",
+    "motivo": "rotina diária: Cargo Contador não existe no Edital 001/2026 de Landri Sales (Instituto Vicente Nelson, publicado 11/12/2026): o quadro traz Agente Administrativo, Assistente Social, Nutricionista, Pedagogo e professores; nenhum cargo contábil.",
+    "em": "2026-12-12"
+  },
+  "e-d8af7881c497": {
+    "orgao": "Prefeitura Municipal de Santa Luzia",
+    "cargo": "Controladoria Geral",
+    "motivo": "rotina diária: Cargo 'Controladoria Geral' não existe no Edital Normativo 01/2026 de Santa Luzia/PB (Instituto Educa, retificado pelo Edital 02/2026 em 11/12): quadro sem Contador/Controle Interno, salários R$ 1.650,00 base.",
+    "em": "2026-12-12"
+  },
+  "e-bf16fc671914": {
+    "orgao": "Prefeitura de Nova Mamoré e Câmara de Nova Mamoré",
+    "cargo": "Contador",
+    "motivo": "rotina diária: duplicado de e-61e2d71b8f13 (mesmo Contador SEMFAZ do Edital 01/2026 unificado de Nova Mamoré); este card aponta para o cod=792 do IBGP, que é a Câmara de Capela Nova/MG, concurso errado e sem Contador.",
+    "em": "2026-12-12"
   }
 }

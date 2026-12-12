@@ -293,6 +293,13 @@
   "origem": "https://camaracxc.mg.gov.br/site/wp-content/uploads/2026/10/EDITAL-No-01-2026-CONCURSO_CAM-CEL-XAVIER-CHAVES-MG.pdf",
   "sha256_8": "ed52284a"
  },
+ "e-1f785104f38b": {
+  "arquivo": "data/editais-pdf/e-1f785104f38b-7b7178e6.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 332616,
+  "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/25914/?file=site/anexos/819/1Anexo_I_Cargos_Requisitos_Vagas_Vencimentos.pdf",
+  "sha256_8": "7b7178e6"
+ },
  "e-1f992153ae37": {
   "arquivo": "data/editais-pdf/e-1f992153ae37-87e05ef7.pdf",
   "baixadoEm": "2026-11-30",
@@ -384,6 +391,13 @@
   "origem": "https://anexos-r2.selecao.net.br/uploads/301/concursos/279/anexos/c28884d9-8fb7-4db6-ab57-699f4f9241da.pdf",
   "sha256_8": "36993f7f"
  },
+ "e-2cbb368e35f1": {
+  "arquivo": "data/editais-pdf/e-2cbb368e35f1-e9dde383.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 385604,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/770/concursos/27/anexos/c6fd9d37-5a12-4554-b181-e897016d23ac.pdf",
+  "sha256_8": "e9dde383"
+ },
  "e-2e00919d1a01": {
   "arquivo": "data/editais-pdf/e-2e00919d1a01-a2465c03.pdf",
   "baixadoEm": "2026-12-07",
@@ -404,6 +418,13 @@
   "bytes": 1445096,
   "origem": "https://www.dropbox.com/scl/fi/gkf51ehxe4pru8ykt3z0y/EDITAL_DE_ABERTURA_CONCURSO_PUBLICO_001_2026_Camara_de_Jacutinga_MG_RETIFICADO_2026_11_06_10_03_28.pdf?rlkey=9y9hvqcn6nijiexrnmfdhu2q3&dl=0&raw=1",
   "sha256_8": "26f89982"
+ },
+ "e-30b5582ea5bd": {
+  "arquivo": "data/editais-pdf/e-30b5582ea5bd-80abf251.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 687825,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/779/concursos/109/anexos/9518884d-b834-45cf-b885-6b59f80dea5e.pdf",
+  "sha256_8": "80abf251"
  },
  "e-3117ccd5a33a": {
   "arquivo": "data/editais-pdf/e-3117ccd5a33a-25a84b60.pdf",
@@ -509,6 +530,13 @@
   "bytes": 387238,
   "origem": "https://anexos-r2.selecao.net.br/uploads/827/concursos/52/anexos/be4d0fbd-158c-4317-83ef-d3b0a504d412.pdf",
   "sha256_8": "32ee6e8b"
+ },
+ "e-3a2da5c14bcc": {
+  "arquivo": "data/editais-pdf/e-3a2da5c14bcc-7036e16d.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 1212712,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/193/anexos/2888a0ca-2960-4132-a5af-70964f815033.pdf",
+  "sha256_8": "7036e16d"
  },
  "e-3b22789a3bec": {
   "arquivo": "data/editais-pdf/e-3b22789a3bec-6dd9fa95.pdf",
@@ -811,6 +839,13 @@
   "origem": "https://concurso.fundacaofapec.org.br/arquivo.php?file=edital/1/22/3e2d0c56d1f936e1dfd8b27a79ffcaa8.pdf",
   "sha256_8": "9cc5b39e"
  },
+ "e-61e2d71b8f13": {
+  "arquivo": "data/editais-pdf/e-61e2d71b8f13-7b7178e6.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 332616,
+  "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/25914/?file=site/anexos/819/1Anexo_I_Cargos_Requisitos_Vagas_Vencimentos.pdf",
+  "sha256_8": "7b7178e6"
+ },
  "e-629aff3b848f": {
   "arquivo": "data/editais-pdf/e-629aff3b848f-712f084f.pdf",
   "baixadoEm": "2026-11-30",
@@ -834,7 +869,7 @@
  },
  "e-64c20b4f696f": {
   "arquivo": "data/editais-pdf/e-64c20b4f696f-d3b1f075.pdf",
-  "baixadoEm": "2026-12-11",
+  "baixadoEm": "2026-12-12",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -876,14 +911,14 @@
  },
  "e-6a88643595c9": {
   "arquivo": "data/editais-pdf/e-6a88643595c9-f2d14d6b.pdf",
-  "baixadoEm": "2026-12-11",
+  "baixadoEm": "2026-12-12",
   "bytes": 685480,
   "origem": "https://dhg1h5j42swfq.cloudfront.net/2026/11/05115526/edital-concurso-cachoeiro-de-itapemirim-2026-estrategia-concursos.pdf",
   "sha256_8": "f2d14d6b"
  },
  "e-6ad0740a2c03": {
   "arquivo": "data/editais-pdf/e-6ad0740a2c03-d3b1f075.pdf",
-  "baixadoEm": "2026-12-11",
+  "baixadoEm": "2026-12-12",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -901,6 +936,13 @@
   "bytes": 767088,
   "origem": "https://anexos-r2.selecao.net.br/uploads/281/concursos/4236/anexos/4bc92784-ef49-4de3-a5c5-48b45e9b6a61.pdf",
   "sha256_8": "353a1bd5"
+ },
+ "e-6fad88cee1ea": {
+  "arquivo": "data/editais-pdf/e-6fad88cee1ea-852d6b26.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 1102371,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/8f20eda7-df3a-463a-a66d-803dfbcaeefa.pdf",
+  "sha256_8": "852d6b26"
  },
  "e-703a8973f8cd": {
   "arquivo": "data/editais-pdf/e-703a8973f8cd-2481b01b.pdf",
@@ -1077,12 +1119,26 @@
   "origem": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2572/17fd0f86e3b7f6b80099d17b68725358.pdf",
   "sha256_8": "c0e64f79"
  },
+ "e-8ae0b3183f2e": {
+  "arquivo": "data/editais-pdf/e-8ae0b3183f2e-7b7178e6.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 332616,
+  "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/25914/?file=site/anexos/819/1Anexo_I_Cargos_Requisitos_Vagas_Vencimentos.pdf",
+  "sha256_8": "7b7178e6"
+ },
  "e-8babfa16168d": {
   "arquivo": "data/editais-pdf/e-8babfa16168d-acdcf9d7.pdf",
   "baixadoEm": "2026-11-30",
   "bytes": 550743,
   "origem": "https://anexos-r2.selecao.net.br/uploads/810/concursos/210/anexos/2dad040c-d4d9-4b3c-8659-e41f5ea51d5c.pdf",
   "sha256_8": "acdcf9d7"
+ },
+ "e-8c5d14617c77": {
+  "arquivo": "data/editais-pdf/e-8c5d14617c77-d231af01.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 625302,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/301/concursos/303/anexos/8c12a305-cf7f-40f5-b53a-d96088fad38a.pdf",
+  "sha256_8": "d231af01"
  },
  "e-8d37bc62a61d": {
   "arquivo": "data/editais-pdf/e-8d37bc62a61d-768a14f7.pdf",
@@ -1107,7 +1163,7 @@
  },
  "e-8fc716821b6e": {
   "arquivo": "data/editais-pdf/e-8fc716821b6e-f2cc46dc.pdf",
-  "baixadoEm": "2026-12-11",
+  "baixadoEm": "2026-12-12",
   "bytes": 1194299,
   "origem": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2579/b73f7a90809b1cfba69f96a8d494b10a.pdf",
   "sha256_8": "f2cc46dc"
@@ -1202,6 +1258,13 @@
   "bytes": 2844712,
   "origem": "https://glconsultoria.com.br/arquivo.php?file=edital/1/353/d1a171a5f87d87dc2da93b7a3017349d.pdf",
   "sha256_8": "df8288a0"
+ },
+ "e-9a8463036edb": {
+  "arquivo": "data/editais-pdf/e-9a8463036edb-7036e16d.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 1212712,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/193/anexos/2888a0ca-2960-4132-a5af-70964f815033.pdf",
+  "sha256_8": "7036e16d"
  },
  "e-9c1356a9c80f": {
   "arquivo": "data/editais-pdf/e-9c1356a9c80f-24906259.pdf",
@@ -1413,6 +1476,13 @@
   "origem": "https://www.concursosfau.com.br//sistema/uploads/EDITAL_CONCURSO_PUBLICO_PALMITAL_2.pdf",
   "sha256_8": "e6d08707"
  },
+ "e-b30c86ecf4c5": {
+  "arquivo": "data/editais-pdf/e-b30c86ecf4c5-852d6b26.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 1102371,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/8f20eda7-df3a-463a-a66d-803dfbcaeefa.pdf",
+  "sha256_8": "852d6b26"
+ },
  "e-b33427e058a6": {
   "arquivo": "data/editais-pdf/e-51d4ef6b17f3-6625c7c7.pdf",
   "baixadoEm": "2026-12-07",
@@ -1426,6 +1496,13 @@
   "bytes": 896141,
   "origem": "https://consulpam.com.br/arquivos/20261116_104841_EDITAL%20001.2026%20-%20S%C3%83O%20MATEUS%20DO%20MARANH%C3%83O%20-%20CARGOS%20GERAIS%20-%2016.11.26.pdf",
   "sha256_8": "15ec8a25"
+ },
+ "e-b3fb6bfc9770": {
+  "arquivo": "data/editais-pdf/e-b3fb6bfc9770-852d6b26.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 1102371,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/8f20eda7-df3a-463a-a66d-803dfbcaeefa.pdf",
+  "sha256_8": "852d6b26"
  },
  "e-b47b6e7046c1": {
   "arquivo": "data/editais-pdf/e-b47b6e7046c1-015e137e.pdf",
@@ -1455,6 +1532,20 @@
   "origem": "https://anexos-r2.selecao.net.br/uploads/882/concursos/6/anexos/dae21425-b3a9-4c27-93f1-75d283811239.pdf",
   "sha256_8": "d1cdc94a"
  },
+ "e-b6eec1b24f9e": {
+  "arquivo": "data/editais-pdf/e-b6eec1b24f9e-7b7178e6.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 332616,
+  "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/25914/?file=site/anexos/819/1Anexo_I_Cargos_Requisitos_Vagas_Vencimentos.pdf",
+  "sha256_8": "7b7178e6"
+ },
+ "e-b6ff554be9b1": {
+  "arquivo": "data/editais-pdf/e-b6ff554be9b1-852d6b26.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 1102371,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/191/anexos/8f20eda7-df3a-463a-a66d-803dfbcaeefa.pdf",
+  "sha256_8": "852d6b26"
+ },
  "e-b9ea878b6941": {
   "arquivo": "data/editais-pdf/e-b9ea878b6941-63864ddf.pdf",
   "baixadoEm": "2026-12-07",
@@ -1476,12 +1567,26 @@
   "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/23586/?file=site/anexos/731/01%20-%20ANEXO%20I%20%96%20REQUISITOS_PCD.pdf",
   "sha256_8": "0565c3b5"
  },
+ "e-bc9f535a0174": {
+  "arquivo": "data/editais-pdf/e-bc9f535a0174-ccce1211.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 1553981,
+  "origem": "https://glconsultoria.com.br/arquivo.php?file=edital/1/355/83b2fc66b1bc241684b9fb63b60efe59.pdf",
+  "sha256_8": "ccce1211"
+ },
  "e-bcde7dda366f": {
   "arquivo": "data/editais-pdf/e-bcde7dda366f-b05f0776.pdf",
   "baixadoEm": "2026-10-12",
   "bytes": 211743,
   "origem": "https://www.funcamp.unicamp.br/portal/content/arquivos/Igualdade_Salarial_1Semestre2024.pdf",
   "sha256_8": "b05f0776"
+ },
+ "e-bf16fc671914": {
+  "arquivo": "data/editais-pdf/e-bf16fc671914-bdc5847d.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 162574,
+  "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24446/?file=site/anexos/792/01%20-%20ANEXO%20I%20-%20REQUISITOS_PCD.pdf",
+  "sha256_8": "bdc5847d"
  },
  "e-bff3e0afe3a8": {
   "arquivo": "data/editais-pdf/e-bff3e0afe3a8-c312453f.pdf",
@@ -1701,11 +1806,11 @@
   "sha256_8": "87e05ef7"
  },
  "e-e81bc4d0ef34": {
-  "arquivo": "data/editais-pdf/e-e81bc4d0ef34-2856c7af.pdf",
-  "baixadoEm": "2026-12-11",
-  "bytes": 332662,
+  "arquivo": "data/editais-pdf/e-e81bc4d0ef34-226fb593.pdf",
+  "baixadoEm": "2026-12-12",
+  "bytes": 889958,
   "origem": "https://ibade.selecao.site/arquivo.php?file=edital/1/130/3a6a4be6ab31f83004a20d3ac25b3e90.pdf",
-  "sha256_8": "2856c7af"
+  "sha256_8": "226fb593"
  },
  "e-e8877a9d073b": {
   "arquivo": "data/editais-pdf/e-e8877a9d073b-57889170.pdf",
@@ -1765,7 +1870,7 @@
  },
  "e-f1756b57afc5": {
   "arquivo": "data/editais-pdf/e-f1756b57afc5-2a27589a.pdf",
-  "baixadoEm": "2026-12-11",
+  "baixadoEm": "2026-12-12",
   "bytes": 1330131,
   "origem": "https://anexos-r2.selecao.net.br/uploads/875/concursos/4/anexos/f83e8ee7-eba4-4239-9210-31d0717543e5.pdf",
   "sha256_8": "2a27589a"
