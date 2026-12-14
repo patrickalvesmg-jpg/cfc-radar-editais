@@ -70,36 +70,9 @@
     "situacao": "em_uso"
   },
   {
-    "dominio": "consulpam.com.br",
-    "nome": "Consulpam",
-    "editais": 12,
-    "fontePrimaria": false,
-    "site": "https://consulpam.com.br/",
-    "estados": [
-      "BA",
-      "CE",
-      "DF",
-      "GO",
-      "MA",
-      "MG",
-      "PA",
-      "PB",
-      "PE",
-      "PI",
-      "PR",
-      "RJ",
-      "RN",
-      "RS",
-      "SC",
-      "SP",
-      "TO"
-    ],
-    "situacao": "em_uso"
-  },
-  {
     "dominio": "concursosfcc.com.br",
     "nome": "FCC",
-    "editais": 12,
+    "editais": 13,
     "fontePrimaria": false,
     "site": "https://www.concursosfcc.com.br/",
     "estados": [
@@ -128,6 +101,33 @@
       "TO"
     ],
     "situacao": "reserva"
+  },
+  {
+    "dominio": "consulpam.com.br",
+    "nome": "Consulpam",
+    "editais": 12,
+    "fontePrimaria": false,
+    "site": "https://consulpam.com.br/",
+    "estados": [
+      "BA",
+      "CE",
+      "DF",
+      "GO",
+      "MA",
+      "MG",
+      "PA",
+      "PB",
+      "PE",
+      "PI",
+      "PR",
+      "RJ",
+      "RN",
+      "RS",
+      "SC",
+      "SP",
+      "TO"
+    ],
+    "situacao": "em_uso"
   },
   {
     "dominio": "institutoconsulplan.org.br",
@@ -1911,20 +1911,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.selecao.net.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.org.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.selecao.net.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },

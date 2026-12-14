@@ -1054,5 +1054,11 @@
     "cargo": "Contador",
     "motivo": "rotina diária: duplicado de e-61e2d71b8f13 (mesmo Contador SEMFAZ do Edital 01/2026 unificado de Nova Mamoré); este card aponta para o cod=792 do IBGP, que é a Câmara de Capela Nova/MG, concurso errado e sem Contador.",
     "em": "2026-12-12"
+  },
+  "e-78bd40fdc2ca": {
+    "orgao": "Banestes - Banco do Estado do Espírito Santo",
+    "cargo": "Analista Econômico Financeiro - Gestão Contábil",
+    "motivo": "rotina diária: Inscrição prorrogada até 14/12/2026 23h59 (página oficial FCC, atualizada 11/12/2026): termina hoje, não há mais prazo vigente.",
+    "em": "2026-12-14"
   }
 }
