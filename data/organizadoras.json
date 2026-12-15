@@ -70,9 +70,36 @@
     "situacao": "em_uso"
   },
   {
+    "dominio": "consulpam.com.br",
+    "nome": "Consulpam",
+    "editais": 12,
+    "fontePrimaria": false,
+    "site": "https://consulpam.com.br/",
+    "estados": [
+      "BA",
+      "CE",
+      "DF",
+      "GO",
+      "MA",
+      "MG",
+      "PA",
+      "PB",
+      "PE",
+      "PI",
+      "PR",
+      "RJ",
+      "RN",
+      "RS",
+      "SC",
+      "SP",
+      "TO"
+    ],
+    "situacao": "em_uso"
+  },
+  {
     "dominio": "concursosfcc.com.br",
     "nome": "FCC",
-    "editais": 13,
+    "editais": 12,
     "fontePrimaria": false,
     "site": "https://www.concursosfcc.com.br/",
     "estados": [
@@ -101,33 +128,6 @@
       "TO"
     ],
     "situacao": "reserva"
-  },
-  {
-    "dominio": "consulpam.com.br",
-    "nome": "Consulpam",
-    "editais": 12,
-    "fontePrimaria": false,
-    "site": "https://consulpam.com.br/",
-    "estados": [
-      "BA",
-      "CE",
-      "DF",
-      "GO",
-      "MA",
-      "MG",
-      "PA",
-      "PB",
-      "PE",
-      "PI",
-      "PR",
-      "RJ",
-      "RN",
-      "RS",
-      "SC",
-      "SP",
-      "TO"
-    ],
-    "situacao": "em_uso"
   },
   {
     "dominio": "institutoconsulplan.org.br",
@@ -206,6 +206,17 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "furb.br",
+    "nome": "FURB",
+    "editais": 11,
+    "fontePrimaria": false,
+    "site": "https://www.furb.br/",
+    "estados": [
+      "SC"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "glconsultoria.com.br",
     "nome": "GL Consultoria",
     "editais": 11,
@@ -243,17 +254,6 @@
       "SP"
     ],
     "situacao": "em_uso"
-  },
-  {
-    "dominio": "furb.br",
-    "nome": "FURB",
-    "editais": 10,
-    "fontePrimaria": false,
-    "site": "https://www.furb.br/",
-    "estados": [
-      "SC"
-    ],
-    "situacao": "reserva"
   },
   {
     "dominio": "vunesp.com.br",
@@ -465,6 +465,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "idcap.org.br",
+    "nome": "IDCAP",
+    "editais": 5,
+    "fontePrimaria": false,
+    "site": "https://idcap.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "imperioconcursos.com.br",
     "nome": "Império Concursos",
     "editais": 5,
@@ -644,6 +653,42 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "institutoaocp.org.br",
+    "nome": "Instituto AOCP",
+    "editais": 4,
+    "fontePrimaria": false,
+    "site": "https://www.institutoaocp.org.br/",
+    "estados": [
+      "AC",
+      "AL",
+      "AM",
+      "BA",
+      "CE",
+      "DF",
+      "ES",
+      "GO",
+      "MA",
+      "MG",
+      "MS",
+      "MT",
+      "PA",
+      "PB",
+      "PE",
+      "PI",
+      "PR",
+      "RJ",
+      "RN",
+      "RO",
+      "RR",
+      "RS",
+      "SC",
+      "SE",
+      "SP",
+      "TO"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutodom.com",
     "nome": "Instituto DOM",
     "editais": 4,
@@ -816,51 +861,6 @@
     "fontePrimaria": false,
     "site": "https://ibdoprojetos.org.br/",
     "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "idcap.org.br",
-    "nome": "IDCAP",
-    "editais": 3,
-    "fontePrimaria": false,
-    "site": "https://idcap.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "institutoaocp.org.br",
-    "nome": "Instituto AOCP",
-    "editais": 3,
-    "fontePrimaria": false,
-    "site": "https://www.institutoaocp.org.br/",
-    "estados": [
-      "AC",
-      "AL",
-      "AM",
-      "BA",
-      "CE",
-      "DF",
-      "ES",
-      "GO",
-      "MA",
-      "MG",
-      "MS",
-      "MT",
-      "PA",
-      "PB",
-      "PE",
-      "PI",
-      "PR",
-      "RJ",
-      "RN",
-      "RO",
-      "RR",
-      "RS",
-      "SC",
-      "SE",
-      "SP",
-      "TO"
-    ],
     "situacao": "reserva"
   },
   {
@@ -1848,6 +1848,18 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "aplicativa.net.br",
+    "nome": "Instituto Aplicativa",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://www.aplicativa.net.br/",
+    "estados": [
+      "MG",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutodom.selecao.net.br",
     "nome": "Institutodom",
     "editais": 1,
@@ -1996,6 +2008,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "ituiutaba.mg.gov.br",
+    "nome": "Ituiutaba",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://ituiutaba.mg.gov.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "jcmconcursos.com.br",
     "nome": "JCM Concursos",
     "editais": 1,
@@ -2138,20 +2159,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "processoseletivo.igesdf.org.br",
-    "nome": "Processoseletivo",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://processoseletivo.igesdf.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "processoseletivo.torres.rs.gov.br",
     "nome": "Processoseletivo",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://processoseletivo.torres.rs.gov.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "processoseletivo.igesdf.org.br",
+    "nome": "Processoseletivo",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://processoseletivo.igesdf.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -4381,18 +4402,6 @@
       "ES",
       "RJ",
       "SC",
-      "SP"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "aplicativa.net.br",
-    "nome": "Instituto Aplicativa",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://www.aplicativa.net.br/",
-    "estados": [
-      "MG",
       "SP"
     ],
     "situacao": "reserva"
