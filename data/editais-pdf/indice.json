@@ -876,7 +876,7 @@
  },
  "e-64c20b4f696f": {
   "arquivo": "data/editais-pdf/e-64c20b4f696f-d3b1f075.pdf",
-  "baixadoEm": "2026-12-15",
+  "baixadoEm": "2026-12-16",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -917,15 +917,15 @@
   "sha256_8": "579d0b44"
  },
  "e-6a88643595c9": {
-  "arquivo": "data/editais-pdf/e-6a88643595c9-f2d14d6b.pdf",
-  "baixadoEm": "2026-12-15",
-  "bytes": 685480,
-  "origem": "https://dhg1h5j42swfq.cloudfront.net/2026/11/05115526/edital-concurso-cachoeiro-de-itapemirim-2026-estrategia-concursos.pdf",
-  "sha256_8": "f2d14d6b"
+  "arquivo": "data/editais-pdf/e-6a88643595c9-025c0ea5.pdf",
+  "baixadoEm": "2026-12-16",
+  "bytes": 632990,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/184/anexos/0f6ae6b1-abdf-449b-bdbf-61e2b70590b6.pdf",
+  "sha256_8": "025c0ea5"
  },
  "e-6ad0740a2c03": {
   "arquivo": "data/editais-pdf/e-6ad0740a2c03-d3b1f075.pdf",
-  "baixadoEm": "2026-12-15",
+  "baixadoEm": "2026-12-16",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -1177,7 +1177,7 @@
  },
  "e-8fc716821b6e": {
   "arquivo": "data/editais-pdf/e-8fc716821b6e-f2cc46dc.pdf",
-  "baixadoEm": "2026-12-15",
+  "baixadoEm": "2026-12-16",
   "bytes": 1194299,
   "origem": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2579/b73f7a90809b1cfba69f96a8d494b10a.pdf",
   "sha256_8": "f2cc46dc"
@@ -1791,6 +1791,13 @@
   "origem": "https://www.legatus.org.br/concursos/3274/download/",
   "sha256_8": "c2fc7202"
  },
+ "e-e11c2a69782b": {
+  "arquivo": "data/editais-pdf/e-e11c2a69782b-2c6544d6.pdf",
+  "baixadoEm": "2026-12-16",
+  "bytes": 1271397,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/567/concursos/2882/anexos/724a5f2b-402f-4f04-bb44-3378685dbb41.pdf",
+  "sha256_8": "2c6544d6"
+ },
  "e-e2ddb02d2f2d": {
   "arquivo": "data/editais-pdf/e-e2ddb02d2f2d-a2a0aae4.pdf",
   "baixadoEm": "2026-12-09",
@@ -1905,7 +1912,7 @@
  },
  "e-ee7a001de3eb": {
   "arquivo": "data/editais-pdf/e-ee7a001de3eb-34b46421.pdf",
-  "baixadoEm": "2026-12-15",
+  "baixadoEm": "2026-12-16",
   "bytes": 652443,
   "origem": "https://ituiutaba.mg.gov.br/financeiro/arquivos/financeiro/10331/PSS_02-2026_AdmRH_Publ-01_Edital.pdf",
   "sha256_8": "34b46421"
@@ -1933,7 +1940,7 @@
  },
  "e-f1756b57afc5": {
   "arquivo": "data/editais-pdf/e-f1756b57afc5-2a27589a.pdf",
-  "baixadoEm": "2026-12-15",
+  "baixadoEm": "2026-12-16",
   "bytes": 1330131,
   "origem": "https://anexos-r2.selecao.net.br/uploads/875/concursos/4/anexos/f83e8ee7-eba4-4239-9210-31d0717543e5.pdf",
   "sha256_8": "2a27589a"

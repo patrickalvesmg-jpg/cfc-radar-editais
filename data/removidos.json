@@ -1066,5 +1066,29 @@
     "cargo": "Auxiliar De Controle Interno",
     "motivo": "rotina diária: Auxiliar de Controle Interno exige só Ensino Médio Completo, sem Ciências Contábeis.",
     "em": "2026-12-15"
+  },
+  "e-e0231a7496e6": {
+    "orgao": "UNC - Universidade do Contestado",
+    "cargo": "Professor - Contabilidade Governamental",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-16"
+  },
+  "e-e9647e6acbdb": {
+    "orgao": "UERR - Universidade Estadual de Roraima",
+    "cargo": "Professor - Ciências Contábeis",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-16"
+  },
+  "e-dd3973c05bd8": {
+    "orgao": "Unemat - Universidade do Estado de Mato Grosso",
+    "cargo": "Mediador Pedagógico - Ciências Contábeis",
+    "motivo": "rotina diária: Edital Unemat 22/2026 é bolsa de mediador pedagógico (R$ 1.100, sem vínculo empregatício), não é cargo para contador (fonte: matéria do PCI; bolsa).",
+    "em": "2026-12-16"
+  },
+  "e-a173aa1622d1": {
+    "orgao": "SEBRAE - Serviço de Apoio às Micro e Pequenas Empresas do Estado de Rondônia",
+    "cargo": "Analista Técnico - Contabilidade",
+    "motivo": "rotina diária: inscrição termina hoje (16/12/2026, 18h pelo portal da FAPETEC, segundo a matéria do PCI); fim de prazo, sem utilidade para o site.",
+    "em": "2026-12-16"
   }
 }
