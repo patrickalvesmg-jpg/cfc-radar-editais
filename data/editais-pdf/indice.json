@@ -272,6 +272,13 @@
   "origem": "https://anexos-r2.selecao.net.br/uploads/745/concursos/59/anexos/08d08b15-91f2-417a-b7e8-d6cf38f7b64b.pdf",
   "sha256_8": "a00ddc86"
  },
+ "e-1d549c2a8adf": {
+  "arquivo": "data/editais-pdf/e-1d549c2a8adf-737e8d67.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 1093728,
+  "origem": "https://www.concursosfcc.com.br/concursos/cetes126/edital_01_2026_10_27__abertura_de_inscricao_ensino_superior_final.pdf",
+  "sha256_8": "737e8d67"
+ },
  "e-1db648fe8d9e": {
   "arquivo": "data/editais-pdf/e-1db648fe8d9e-33ef00ab.pdf",
   "baixadoEm": "2026-12-10",
@@ -496,6 +503,13 @@
   "origem": "https://www.consulpam.com.br/arquivos/20261026_100118_EDITAL%20001.2026%20-%20QUATRO%20BARRAS%20-%20C%C3%82MARA.pdf",
   "sha256_8": "110d38da"
  },
+ "e-37828a49d47f": {
+  "arquivo": "data/editais-pdf/e-37828a49d47f-7bdfb8b3.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 859634,
+  "origem": "https://www.concursosfcc.com.br/concursos/trt23126/trt23_edital_de_abertura_versao_fcc_15.12.2026_atualizado.pdf",
+  "sha256_8": "7bdfb8b3"
+ },
  "e-38185567fd55": {
   "arquivo": "data/editais-pdf/e-38185567fd55-2efe6d82.pdf",
   "baixadoEm": "2026-11-30",
@@ -530,6 +544,13 @@
   "bytes": 652096,
   "origem": "https://anexos-r2.selecao.net.br/uploads/227/concursos/271/anexos/f0e6e1c0-28ef-4fd9-8aeb-805ac325b3ef.pdf",
   "sha256_8": "dfcbfdc4"
+ },
+ "e-39cde960b9ce": {
+  "arquivo": "data/editais-pdf/e-39cde960b9ce-4f97fdf5.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 737943,
+  "origem": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2586/413c56a6879f9e8d33ff1a6d8fc40bcc.pdf",
+  "sha256_8": "4f97fdf5"
  },
  "e-39f73b60ec91": {
   "arquivo": "data/editais-pdf/e-39f73b60ec91-32ee6e8b.pdf",
@@ -692,6 +713,13 @@
   "origem": "https://www.cge.am.gov.br/wp-content/uploads/2024/08/Plano-de-Integridade_CGE.pdf",
   "sha256_8": "bed3b369"
  },
+ "e-4f770c286f43": {
+  "arquivo": "data/editais-pdf/e-4f770c286f43-258eaa9d.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 1412593,
+  "origem": "https://glconsultoria.com.br/arquivo.php?file=edital/1/361/f73ad4f0588156d5f12318bbc27e4b29.pdf",
+  "sha256_8": "258eaa9d"
+ },
  "e-4f85a7373dad": {
   "arquivo": "data/editais-pdf/e-4f85a7373dad-fd1f2d44.pdf",
   "baixadoEm": "2026-11-30",
@@ -790,6 +818,13 @@
   "origem": "https://anexos-r2.selecao.net.br/uploads/729/concursos/63/anexos/a2849e75-754a-4d37-9afa-0280a9062890.pdf",
   "sha256_8": "5ac5ddf5"
  },
+ "e-59c6f9fc7278": {
+  "arquivo": "data/editais-pdf/e-59c6f9fc7278-bff50250.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 1023904,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/41/concursos/303/anexos/c7dc7c74-265a-4355-8d8a-d236325714da.pdf",
+  "sha256_8": "bff50250"
+ },
  "e-5a36c2b82729": {
   "arquivo": "data/editais-pdf/e-5a36c2b82729-37916435.pdf",
   "baixadoEm": "2026-11-30",
@@ -860,6 +895,13 @@
   "origem": "https://imperioconcursos.com.br/arquivo.php?file=edital/1/173/fe5a9f79d266222fc3a437e708f380b5.pdf",
   "sha256_8": "712f084f"
  },
+ "e-62d8195c6042": {
+  "arquivo": "data/editais-pdf/e-62d8195c6042-bff50250.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 1023904,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/41/concursos/303/anexos/c7dc7c74-265a-4355-8d8a-d236325714da.pdf",
+  "sha256_8": "bff50250"
+ },
  "e-62e48eb7ec37": {
   "arquivo": "data/editais-pdf/e-62e48eb7ec37-5ac5ddf5.pdf",
   "baixadoEm": "2026-11-30",
@@ -876,7 +918,7 @@
  },
  "e-64c20b4f696f": {
   "arquivo": "data/editais-pdf/e-64c20b4f696f-d3b1f075.pdf",
-  "baixadoEm": "2026-12-16",
+  "baixadoEm": "2026-12-17",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -925,7 +967,7 @@
  },
  "e-6ad0740a2c03": {
   "arquivo": "data/editais-pdf/e-6ad0740a2c03-d3b1f075.pdf",
-  "baixadoEm": "2026-12-16",
+  "baixadoEm": "2026-12-17",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -1177,7 +1219,7 @@
  },
  "e-8fc716821b6e": {
   "arquivo": "data/editais-pdf/e-8fc716821b6e-f2cc46dc.pdf",
-  "baixadoEm": "2026-12-16",
+  "baixadoEm": "2026-12-17",
   "bytes": 1194299,
   "origem": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2579/b73f7a90809b1cfba69f96a8d494b10a.pdf",
   "sha256_8": "f2cc46dc"
@@ -1195,6 +1237,13 @@
   "bytes": 453156,
   "origem": "https://cdnsite.institutoconsulplan.org.br/concursos/1341/10312a8051334aab9ce6c5fca0589b45.pdf",
   "sha256_8": "3122169c"
+ },
+ "e-91633a1fc879": {
+  "arquivo": "data/editais-pdf/e-91633a1fc879-67cbb04a.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 1300160,
+  "origem": "https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-AFONSO-BEZERRA-1.pdf",
+  "sha256_8": "67cbb04a"
  },
  "e-91ef8845d5d0": {
   "arquivo": "data/editais-pdf/e-91ef8845d5d0-abd3e311.pdf",
@@ -1335,6 +1384,13 @@
   "bytes": 836577,
   "origem": "https://www.consulpam.com.br/arquivos/20261116_170019_EDITAL%20001.2026%20-%20MOREILANDIA%20-%20CARGOS%20GERAIS.pdf",
   "sha256_8": "4204ef33"
+ },
+ "e-9ff6b6d00db3": {
+  "arquivo": "data/editais-pdf/e-9ff6b6d00db3-b59cc185.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 1206762,
+  "origem": "https://www.quartelgeral.mg.gov.br/painel_dados/twd_paginas/16122026-032946/documentos/9ef3c47f04a41cb4963c759d6089b8e5.pdf",
+  "sha256_8": "b59cc185"
  },
  "e-a1919fbf7bb5": {
   "arquivo": "data/editais-pdf/e-a1919fbf7bb5-cc3c8e68.pdf",
@@ -1602,6 +1658,13 @@
   "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24446/?file=site/anexos/792/01%20-%20ANEXO%20I%20-%20REQUISITOS_PCD.pdf",
   "sha256_8": "bdc5847d"
  },
+ "e-bf2dd39546fc": {
+  "arquivo": "data/editais-pdf/e-bf2dd39546fc-258eaa9d.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 1412593,
+  "origem": "https://glconsultoria.com.br/arquivo.php?file=edital/1/361/f73ad4f0588156d5f12318bbc27e4b29.pdf",
+  "sha256_8": "258eaa9d"
+ },
  "e-bff3e0afe3a8": {
   "arquivo": "data/editais-pdf/e-bff3e0afe3a8-c312453f.pdf",
   "baixadoEm": "2026-10-05",
@@ -1756,6 +1819,13 @@
   "origem": "https://anexos-r2.selecao.net.br/uploads/779/concursos/108/anexos/cc6d88fc-6454-48c2-948b-fc8a0cbd32fa.pdf",
   "sha256_8": "26c41d8a"
  },
+ "e-dbb0554b4a16": {
+  "arquivo": "data/editais-pdf/e-dbb0554b4a16-bff50250.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 1023904,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/41/concursos/303/anexos/c7dc7c74-265a-4355-8d8a-d236325714da.pdf",
+  "sha256_8": "bff50250"
+ },
  "e-dce558fef96d": {
   "arquivo": "data/editais-pdf/e-dce558fef96d-dfcbfdc4.pdf",
   "baixadoEm": "2026-12-15",
@@ -1889,6 +1959,13 @@
   "origem": "https://www.concursosfau.com.br//sistema/uploads/ANEXO_I_-_REQUISITOS_E_ATRIBUICOES_DO_CARGO_-_PREFEITURA_4.pdf",
   "sha256_8": "e4bf7d3d"
  },
+ "e-ea849d07a197": {
+  "arquivo": "data/editais-pdf/e-ea849d07a197-258eaa9d.pdf",
+  "baixadoEm": "2026-12-17",
+  "bytes": 1412593,
+  "origem": "https://glconsultoria.com.br/arquivo.php?file=edital/1/361/f73ad4f0588156d5f12318bbc27e4b29.pdf",
+  "sha256_8": "258eaa9d"
+ },
  "e-ea9df498e761": {
   "arquivo": "data/editais-pdf/e-ea9df498e761-e1d29dbc.pdf",
   "baixadoEm": "2026-11-30",
@@ -1912,7 +1989,7 @@
  },
  "e-ee7a001de3eb": {
   "arquivo": "data/editais-pdf/e-ee7a001de3eb-34b46421.pdf",
-  "baixadoEm": "2026-12-16",
+  "baixadoEm": "2026-12-17",
   "bytes": 652443,
   "origem": "https://ituiutaba.mg.gov.br/financeiro/arquivos/financeiro/10331/PSS_02-2026_AdmRH_Publ-01_Edital.pdf",
   "sha256_8": "34b46421"
@@ -1940,7 +2017,7 @@
  },
  "e-f1756b57afc5": {
   "arquivo": "data/editais-pdf/e-f1756b57afc5-2a27589a.pdf",
-  "baixadoEm": "2026-12-16",
+  "baixadoEm": "2026-12-17",
   "bytes": 1330131,
   "origem": "https://anexos-r2.selecao.net.br/uploads/875/concursos/4/anexos/f83e8ee7-eba4-4239-9210-31d0717543e5.pdf",
   "sha256_8": "2a27589a"

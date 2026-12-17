@@ -52,6 +52,18 @@
     "situacao": "em_uso"
   },
   {
+    "dominio": "glconsultoria.com.br",
+    "nome": "GL Consultoria",
+    "editais": 15,
+    "fontePrimaria": false,
+    "site": "https://portal.glconsultoria.com.br/",
+    "estados": [
+      "MG",
+      "SP"
+    ],
+    "situacao": "em_uso"
+  },
+  {
     "dominio": "access.org.br",
     "nome": "Instituto Access",
     "editais": 15,
@@ -146,18 +158,6 @@
       "TO"
     ],
     "situacao": "reserva"
-  },
-  {
-    "dominio": "glconsultoria.com.br",
-    "nome": "GL Consultoria",
-    "editais": 12,
-    "fontePrimaria": false,
-    "site": "https://portal.glconsultoria.com.br/",
-    "estados": [
-      "MG",
-      "SP"
-    ],
-    "situacao": "em_uso"
   },
   {
     "dominio": "institutoconsulplan.org.br",
@@ -539,6 +539,20 @@
       "CE",
       "PE",
       "SC"
+    ],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "w2consultores.com.br",
+    "nome": "W2 Auditoria e Consultoria",
+    "editais": 5,
+    "fontePrimaria": false,
+    "site": "https://www.w2consultores.com.br/",
+    "estados": [
+      "ES",
+      "GO",
+      "MG",
+      "MT"
     ],
     "situacao": "reserva"
   },
@@ -1280,20 +1294,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "w2consultores.com.br",
-    "nome": "W2 Auditoria e Consultoria",
-    "editais": 2,
-    "fontePrimaria": false,
-    "site": "https://www.w2consultores.com.br/",
-    "estados": [
-      "ES",
-      "GO",
-      "MG",
-      "MT"
-    ],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "apiceconsultoria.com",
     "nome": "Ápice",
     "editais": 2,
@@ -1520,15 +1520,6 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://cotec-fadenor.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "cpc.uerr.edu.br",
-    "nome": "CPC",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://cpc.uerr.edu.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1920,20 +1911,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.org.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.selecao.net.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.org.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
