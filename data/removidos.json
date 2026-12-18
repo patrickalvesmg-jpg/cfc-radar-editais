@@ -1096,5 +1096,47 @@
     "cargo": "Residente Técnico-Superior - Contabilidade",
     "motivo": "rotina diária: Programa de residência técnico-superior (Residente), não é cargo para contador.",
     "em": "2026-12-17"
+  },
+  "e-09fbe50da2b2": {
+    "orgao": "UFAM - Universidade Federal do Amazonas",
+    "cargo": "Professor Substituto - Contabilidade",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-18"
+  },
+  "e-cb88e904c33d": {
+    "orgao": "UFRA - Universidade Federal Rural da Amazônia",
+    "cargo": "Professor - Contabilidade",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-18"
+  },
+  "e-66ad61ffef3c": {
+    "orgao": "UERR - Universidade Estadual de Roraima",
+    "cargo": "Professor - Ciências Contábeis",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-18"
+  },
+  "e-5f9a072692c3": {
+    "orgao": "Prefeitura Municipal de Santo Estêvão",
+    "cargo": "Agente De Merenda",
+    "motivo": "rotina diária: Agente de Merenda não é cargo contábil; o edital (ISET, Santo Estêvão) não cita Ciências Contábeis nem contador.",
+    "em": "2026-12-18"
+  },
+  "e-869ba90e55d5": {
+    "orgao": "Prefeitura Municipal de Maracajá",
+    "cargo": "Técnico Em Contabilidade",
+    "motivo": "rotina diária: Edital 001/2026 de Maracajá (Legalle) não tem cargo de Técnico em Contabilidade; o termo só aparece como habilitação aceita para Auxiliar de Serviços Administrativos (p.3), R$ 2.565,31.",
+    "em": "2026-12-18"
+  },
+  "e-0917a74361cf": {
+    "orgao": "Prefeitura Municipal de Maracajá",
+    "cargo": "Contabilidade",
+    "motivo": "rotina diária: Edital 001/2026 de Maracajá (Legalle) não tem cargo contábil; 'Técnico em Contabilidade' só aparece como habilitação aceita para Auxiliar de Serviços Administrativos (p.3).",
+    "em": "2026-12-18"
+  },
+  "e-482382749086": {
+    "orgao": "Prefeitura de Vale Verde",
+    "cargo": "Contador",
+    "motivo": "rotina diária: Vale Verde/RS: inscrições presenciais de 17 e 18/12/2026 (só a matéria do PCI informa), terminam hoje; sem edital oficial acessível.",
+    "em": "2026-12-18"
   }
 }

@@ -82,9 +82,42 @@
     "situacao": "em_uso"
   },
   {
+    "dominio": "concursosfcc.com.br",
+    "nome": "FCC",
+    "editais": 14,
+    "fontePrimaria": false,
+    "site": "https://www.concursosfcc.com.br/",
+    "estados": [
+      "AL",
+      "AM",
+      "AP",
+      "BA",
+      "CE",
+      "DF",
+      "ES",
+      "GO",
+      "MA",
+      "MS",
+      "MT",
+      "PB",
+      "PE",
+      "PI",
+      "PR",
+      "RJ",
+      "RN",
+      "RR",
+      "RS",
+      "SC",
+      "SE",
+      "SP",
+      "TO"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "legalleconcursos.com.br",
     "nome": "Legalle Concursos",
-    "editais": 13,
+    "editais": 14,
     "fontePrimaria": false,
     "site": "https://portal.editais.legalleconcursos.com.br/",
     "estados": [
@@ -125,39 +158,6 @@
       "TO"
     ],
     "situacao": "em_uso"
-  },
-  {
-    "dominio": "concursosfcc.com.br",
-    "nome": "FCC",
-    "editais": 12,
-    "fontePrimaria": false,
-    "site": "https://www.concursosfcc.com.br/",
-    "estados": [
-      "AL",
-      "AM",
-      "AP",
-      "BA",
-      "CE",
-      "DF",
-      "ES",
-      "GO",
-      "MA",
-      "MS",
-      "MT",
-      "PB",
-      "PE",
-      "PI",
-      "PR",
-      "RJ",
-      "RN",
-      "RR",
-      "RS",
-      "SC",
-      "SE",
-      "SP",
-      "TO"
-    ],
-    "situacao": "reserva"
   },
   {
     "dominio": "institutoconsulplan.org.br",
@@ -316,6 +316,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "institutolegalle.org.br",
+    "nome": "Instituto Legalle",
+    "editais": 8,
+    "fontePrimaria": false,
+    "site": "https://institutolegalle.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "quadrix.org.br",
     "nome": "Instituto Quadrix",
     "editais": 8,
@@ -434,15 +443,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutolegalle.org.br",
-    "nome": "Instituto Legalle",
-    "editais": 6,
-    "fontePrimaria": false,
-    "site": "https://institutolegalle.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "sctreinamentos.selecao.site",
     "nome": "Sctreinamentos",
     "editais": 6,
@@ -458,6 +458,37 @@
     "fontePrimaria": false,
     "site": "https://aplicativa.selecao.net.br/",
     "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "aprendersc.srv.br",
+    "nome": "Aprendersc",
+    "editais": 5,
+    "fontePrimaria": false,
+    "site": "https://aprendersc.srv.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "funvapi.com.br",
+    "nome": "FUNVAPI",
+    "editais": 5,
+    "fontePrimaria": false,
+    "site": "https://www.funvapi.com.br/",
+    "estados": [
+      "AL",
+      "AM",
+      "CE",
+      "GO",
+      "MA",
+      "PA",
+      "PB",
+      "PE",
+      "PI",
+      "RN",
+      "RO",
+      "RR"
+    ],
     "situacao": "reserva"
   },
   {
@@ -571,15 +602,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "aprendersc.srv.br",
-    "nome": "Aprendersc",
-    "editais": 4,
-    "fontePrimaria": false,
-    "site": "https://aprendersc.srv.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "exameconsultores.com.br",
     "nome": "Exame Consultores",
     "editais": 4,
@@ -632,28 +654,6 @@
       "SE",
       "SP",
       "TO"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "funvapi.com.br",
-    "nome": "FUNVAPI",
-    "editais": 4,
-    "fontePrimaria": false,
-    "site": "https://www.funvapi.com.br/",
-    "estados": [
-      "AL",
-      "AM",
-      "CE",
-      "GO",
-      "MA",
-      "PA",
-      "PB",
-      "PE",
-      "PI",
-      "RN",
-      "RO",
-      "RR"
     ],
     "situacao": "reserva"
   },
@@ -785,6 +785,15 @@
       "RS",
       "SP"
     ],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "iset.selecao.net.br",
+    "nome": "ISET",
+    "editais": 4,
+    "fontePrimaria": false,
+    "site": "https://iset.selecao.net.br/",
+    "estados": [],
     "situacao": "reserva"
   },
   {
@@ -939,15 +948,6 @@
     "editais": 3,
     "fontePrimaria": false,
     "site": "https://ipell.com.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "iset.selecao.net.br",
-    "nome": "ISET",
-    "editais": 3,
-    "fontePrimaria": false,
-    "site": "https://iset.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1524,6 +1524,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "cpc.uerr.edu.br",
+    "nome": "CPC",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://cpc.uerr.edu.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "cpcon.uepb.edu.br",
     "nome": "CPCON",
     "editais": 1,
@@ -1911,20 +1920,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.selecao.net.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.org.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.selecao.net.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2193,6 +2202,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://ps-adm-871.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "quartelgeral.mg.gov.br",
+    "nome": "Quartelgeral",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://quartelgeral.mg.gov.br/",
     "estados": [],
     "situacao": "reserva"
   },
