@@ -195,6 +195,13 @@
   "origem": "https://anexos-r2.selecao.net.br/uploads/846/concursos/37/anexos/5858c411-9108-4380-80a5-9f5bc48c43bd.pdf",
   "sha256_8": "525e0d68"
  },
+ "e-15d2303313ec": {
+  "arquivo": "data/editais-pdf/e-15d2303313ec-4f049e89.pdf",
+  "baixadoEm": "2026-12-19",
+  "bytes": 634986,
+  "origem": "https://aroeira.org.br/wp-content/uploads/2026/12/EDITAL-012026-ABERTURA-E-REGULAMENTO-.pdf",
+  "sha256_8": "4f049e89"
+ },
  "e-15f6337c0848": {
   "arquivo": "data/editais-pdf/e-15f6337c0848-7398e932.pdf",
   "baixadoEm": "2026-11-30",
@@ -439,6 +446,13 @@
   "bytes": 687825,
   "origem": "https://anexos-r2.selecao.net.br/uploads/779/concursos/109/anexos/9518884d-b834-45cf-b885-6b59f80dea5e.pdf",
   "sha256_8": "80abf251"
+ },
+ "e-31177ac6ae5b": {
+  "arquivo": "data/editais-pdf/e-31177ac6ae5b-79f80dcc.pdf",
+  "baixadoEm": "2026-12-19",
+  "bytes": 284656,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/184/anexos/0f6ae6b1-abdf-449b-bdbf-61e2b70590b6.pdf",
+  "sha256_8": "79f80dcc"
  },
  "e-3117ccd5a33a": {
   "arquivo": "data/editais-pdf/e-3117ccd5a33a-25a84b60.pdf",
@@ -811,6 +825,13 @@
   "origem": "https://anexos-r2.selecao.net.br/uploads/827/concursos/50/anexos/c9bfdba1-dae3-42d2-b005-40313e89e1e4.pdf",
   "sha256_8": "83db12a8"
  },
+ "e-5796bcc275ae": {
+  "arquivo": "data/editais-pdf/e-5796bcc275ae-29daf7ab.pdf",
+  "baixadoEm": "2026-12-19",
+  "bytes": 887189,
+  "origem": "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf",
+  "sha256_8": "29daf7ab"
+ },
  "e-58ab92795dd4": {
   "arquivo": "data/editais-pdf/e-58ab92795dd4-5ac5ddf5.pdf",
   "baixadoEm": "2026-11-30",
@@ -918,7 +939,7 @@
  },
  "e-64c20b4f696f": {
   "arquivo": "data/editais-pdf/e-64c20b4f696f-d3b1f075.pdf",
-  "baixadoEm": "2026-12-18",
+  "baixadoEm": "2026-12-21",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -967,7 +988,7 @@
  },
  "e-6ad0740a2c03": {
   "arquivo": "data/editais-pdf/e-6ad0740a2c03-d3b1f075.pdf",
-  "baixadoEm": "2026-12-18",
+  "baixadoEm": "2026-12-21",
   "bytes": 796913,
   "origem": "https://www.inscricoesceibtec.com.br/arquivos/arquivo_261209013409_384.pdf",
   "sha256_8": "d3b1f075"
@@ -1006,6 +1027,13 @@
   "bytes": 1692139,
   "origem": "https://anexos-r2.selecao.net.br/uploads/13/concursos/66/anexos/4fd3a0ef-8c6b-426f-9985-1e540786b6fc.pdf",
   "sha256_8": "1509c58f"
+ },
+ "e-70c910d1fe4b": {
+  "arquivo": "data/editais-pdf/e-70c910d1fe4b-a74a25ef.pdf",
+  "baixadoEm": "2026-12-20",
+  "bytes": 1737414,
+  "origem": "https://noticias.sorocaba.sp.gov.br/wp-content/uploads/2026/12/4101-18-DE-DEZEMBRO-DE-2026-Edital-no-02_2026-Abertura-de-Inscricoes.pdf",
+  "sha256_8": "a74a25ef"
  },
  "e-716111bdbbd4": {
   "arquivo": "data/editais-pdf/e-716111bdbbd4-2af60fbd.pdf",
@@ -1069,6 +1097,13 @@
   "bytes": 620916,
   "origem": "https://www.funatec.org.br/files/2026/12/09/00-edital-itaipava-do-grajau-ma-1796844593.pdf",
   "sha256_8": "2e548513"
+ },
+ "e-7b84c167b140": {
+  "arquivo": "data/editais-pdf/e-7b84c167b140-731df093.pdf",
+  "baixadoEm": "2026-12-19",
+  "bytes": 1127826,
+  "origem": "http://www.bertprev.sp.gov.br/wp-content/uploads/2026/12/BERTPREV_Edital-de-Abertura_CP-012026_17122026_V-II.pdf",
+  "sha256_8": "731df093"
  },
  "e-7c9c45ee1283": {
   "arquivo": "data/editais-pdf/e-7c9c45ee1283-009ca539.pdf",
@@ -1161,6 +1196,13 @@
   "origem": "https://www.imam.org.br/documentos/EditalCamaraDivisaNovaConcuso001202691639210066104270828.pdf",
   "sha256_8": "fd3885bf"
  },
+ "e-87c18c5defe7": {
+  "arquivo": "data/editais-pdf/e-87c18c5defe7-e3a021c3.pdf",
+  "baixadoEm": "2026-12-19",
+  "bytes": 5546846,
+  "origem": "https://ecrie.com.br/sistema/conteudos/arquivo/a_271_0_1_18122026151813.pdf",
+  "sha256_8": "e3a021c3"
+ },
  "e-8909c552828a": {
   "arquivo": "data/editais-pdf/e-8909c552828a-c0e64f79.pdf",
   "baixadoEm": "2026-11-30",
@@ -1219,7 +1261,7 @@
  },
  "e-8fc716821b6e": {
   "arquivo": "data/editais-pdf/e-8fc716821b6e-f2cc46dc.pdf",
-  "baixadoEm": "2026-12-18",
+  "baixadoEm": "2026-12-21",
   "bytes": 1194299,
   "origem": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2579/b73f7a90809b1cfba69f96a8d494b10a.pdf",
   "sha256_8": "f2cc46dc"
@@ -1350,6 +1392,13 @@
   "origem": "https://www.consulpam.com.br/arquivos/20261116_170019_EDITAL%20001.2026%20-%20MOREILANDIA%20-%20CARGOS%20GERAIS.pdf",
   "sha256_8": "4204ef33"
  },
+ "e-9cfcad08c1a9": {
+  "arquivo": "data/editais-pdf/e-9cfcad08c1a9-e469082a.pdf",
+  "baixadoEm": "2026-12-19",
+  "bytes": 497775,
+  "origem": "http://www.camaraaluminio.sp.gov.br/Noticias?id=1090&handler=Imagem",
+  "sha256_8": "e469082a"
+ },
  "e-9d4da856f4d0": {
   "arquivo": "data/editais-pdf/e-9d4da856f4d0-87e05ef7.pdf",
   "baixadoEm": "2026-11-30",
@@ -1447,6 +1496,13 @@
   "bytes": 415857,
   "origem": "https://anexos-r2.selecao.net.br/uploads/797/concursos/172/anexos/021dd8a7-fc7c-4ab6-83a0-0e3befcf936c.pdf",
   "sha256_8": "b59cfd23"
+ },
+ "e-a64543e87715": {
+  "arquivo": "data/editais-pdf/e-a64543e87715-731df093.pdf",
+  "baixadoEm": "2026-12-19",
+  "bytes": 1127826,
+  "origem": "http://www.bertprev.sp.gov.br/wp-content/uploads/2026/12/BERTPREV_Edital-de-Abertura_CP-012026_17122026_V-II.pdf",
+  "sha256_8": "731df093"
  },
  "e-a8ae9d1efe72": {
   "arquivo": "data/editais-pdf/e-a8ae9d1efe72-ae19bae5.pdf",
@@ -1889,6 +1945,13 @@
   "origem": "https://institutolegalle.org.br/arquivo.php?file=edital/1/93/6792749ddd373d9cb8bf09b38d7c8c84.pdf",
   "sha256_8": "a70e4a4f"
  },
+ "e-e414225cf906": {
+  "arquivo": "data/editais-pdf/e-e414225cf906-79f80dcc.pdf",
+  "baixadoEm": "2026-12-20",
+  "bytes": 284656,
+  "origem": "https://anexos-r2.selecao.net.br/uploads/422/concursos/184/anexos/0f6ae6b1-abdf-449b-bdbf-61e2b70590b6.pdf",
+  "sha256_8": "79f80dcc"
+ },
  "e-e53c81a484ed": {
   "arquivo": "data/editais-pdf/e-e53c81a484ed-0c80d15b.pdf",
   "baixadoEm": "2026-12-15",
@@ -2001,6 +2064,13 @@
   "origem": "https://institutoatame.org.br/arquivo.php?file=edital/1/38/7509ce02d44844a2a0397c838a2ba557.pdf",
   "sha256_8": "fe2f7cc3"
  },
+ "e-eeec901b4050": {
+  "arquivo": "data/editais-pdf/e-eeec901b4050-42755f99.pdf",
+  "baixadoEm": "2026-12-20",
+  "bytes": 1018135,
+  "origem": "https://www.consulpam.com.br/arquivos/20261218_083109_Edital_001_2026_JATAI_18_12_2026.pdf",
+  "sha256_8": "42755f99"
+ },
  "e-ef854ee9f8be": {
   "arquivo": "data/editais-pdf/e-ef854ee9f8be-63864ddf.pdf",
   "baixadoEm": "2026-11-30",
@@ -2017,7 +2087,7 @@
  },
  "e-f1756b57afc5": {
   "arquivo": "data/editais-pdf/e-f1756b57afc5-2a27589a.pdf",
-  "baixadoEm": "2026-12-18",
+  "baixadoEm": "2026-12-21",
   "bytes": 1330131,
   "origem": "https://anexos-r2.selecao.net.br/uploads/875/concursos/4/anexos/f83e8ee7-eba4-4239-9210-31d0717543e5.pdf",
   "sha256_8": "2a27589a"
@@ -2049,6 +2119,13 @@
   "bytes": 1741492,
   "origem": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-sao-luis-dos-montes-belos/sistema/arquivos/editais/Edital_de_Abertura_Consolidado_Concurso_P%C3%BAblico_da_Prefeitura_Municipal_de_S%C3%A3o_Lu%C3%ADs_de_Montes_Belos-GO.pdf",
   "sha256_8": "e3fe4258"
+ },
+ "e-f556121f891e": {
+  "arquivo": "data/editais-pdf/e-f556121f891e-30b6a45b.pdf",
+  "baixadoEm": "2026-12-20",
+  "bytes": 819915,
+  "origem": "https://www.consulpam.com.br/arquivos/20261218_120025_EDITAL%20002.2026%20-%20CAPELA%20DO%20ALTO%20-%20CARGOS%20GERAIS%20-%2018.12.2026.pdf",
+  "sha256_8": "30b6a45b"
  },
  "e-f5faec0ab3b0": {
   "arquivo": "data/editais-pdf/e-f5faec0ab3b0-931652ed.pdf",
@@ -2084,6 +2161,13 @@
   "bytes": 1285445,
   "origem": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2638/anexos/222e87b1-3144-48f0-bf28-73edf859d8e8.pdf",
   "sha256_8": "eeb0b36b"
+ },
+ "e-a073fa74551e": {
+  "arquivo": "data/editais-pdf/e-a073fa74551e-69e0a6fd.pdf",
+  "baixadoEm": "2026-12-19",
+  "bytes": 976165,
+  "origem": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+  "sha256_8": "69e0a6fd"
  },
  "e-f9b9f30953ac": {
   "arquivo": "data/editais-pdf/e-f9b9f30953ac-08598933.pdf",
