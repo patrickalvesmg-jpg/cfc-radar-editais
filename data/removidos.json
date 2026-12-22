@@ -1144,5 +1144,35 @@
     "cargo": "Auditor-Fiscal da Receita Federal do Brasil",
     "motivo": "edital publicado (FGV, inscrições 21/12/2026 a 04/02/2027): substituído pelo cartão e-a073fa74551e",
     "em": "2026-12-21"
+  },
+  "e-0199ebd24643": {
+    "orgao": "FURB - Fundação Universidade Regional de Blumenau",
+    "cargo": "Professor - Contabilidade",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-22"
+  },
+  "e-04a9d55fb465": {
+    "orgao": "UFAM - Universidade Federal do Amazonas",
+    "cargo": "Professor Substituto - Contabilidade Comercial",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-22"
+  },
+  "e-d7daaf79388f": {
+    "orgao": "Fatec Teodoro Sampaio",
+    "cargo": "Professor De Ensino Superior - Contabilidade",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-22"
+  },
+  "e-aaa82dec4460": {
+    "orgao": "Unitins - Universidade Estadual do Tocantins",
+    "cargo": "Professor Regente - Ciências Contábeis",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-22"
+  },
+  "e-3c8dd322228b": {
+    "orgao": "Instituto Federal de Educação",
+    "cargo": "Contabilidade",
+    "motivo": "rotina diária: Não existe cargo 'Contabilidade' no Edital 10/2026 do IF Sudeste MG (só Técnico em Contabilidade e Contador); duplicado de e-06125288a205.",
+    "em": "2026-12-22"
   }
 }

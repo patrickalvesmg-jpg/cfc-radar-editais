@@ -2,7 +2,7 @@
   {
     "dominio": "ibgpconcursos.com.br",
     "nome": "IBGP Concursos",
-    "editais": 33,
+    "editais": 35,
     "fontePrimaria": false,
     "site": "https://ibgpconcursos.com.br/",
     "estados": [
@@ -33,7 +33,7 @@
   {
     "dominio": "access.org.br",
     "nome": "Instituto Access",
-    "editais": 17,
+    "editais": 20,
     "fontePrimaria": true,
     "site": "https://concursos.access.org.br/",
     "estados": [
@@ -1947,20 +1947,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.selecao.net.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.org.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.selecao.net.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2183,20 +2183,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "processoseletivo.igesdf.org.br",
-    "nome": "Processoseletivo",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://processoseletivo.igesdf.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "processoseletivo.torres.rs.gov.br",
     "nome": "Processoseletivo",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://processoseletivo.torres.rs.gov.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "processoseletivo.igesdf.org.br",
+    "nome": "Processoseletivo",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://processoseletivo.igesdf.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2412,15 +2412,6 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://wjconcursos.com.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "www.gov.br",
-    "nome": "WWW",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://www.gov.br/",
     "estados": [],
     "situacao": "reserva"
   },
