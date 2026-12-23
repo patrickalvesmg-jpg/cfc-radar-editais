@@ -1174,5 +1174,53 @@
     "cargo": "Contabilidade",
     "motivo": "rotina diária: Não existe cargo 'Contabilidade' no Edital 10/2026 do IF Sudeste MG (só Técnico em Contabilidade e Contador); duplicado de e-06125288a205.",
     "em": "2026-12-22"
+  },
+  "e-ec19721f871c": {
+    "orgao": "SERTPREV - Instituto Municipal de Previdência de Sertãozinho",
+    "cargo": "Contador",
+    "motivo": "cadastro corrigido na verificação de 23/12/2026; agora é e-752971686916",
+    "em": "2026-12-23"
+  },
+  "e-91633a1fc879": {
+    "orgao": "Câmara de Afonso Bezerra",
+    "cargo": "Analista De Controle Interno",
+    "motivo": "substituído por e-5304cfd5f1d9 (data nova)",
+    "em": "2026-12-23"
+  },
+  "e-1b664d83dede": {
+    "orgao": "UENP - Universidade Estadual do Norte do Paraná",
+    "cargo": "Professor De Ensino Superior - Contabilidade De Custos",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-23"
+  },
+  "e-e6d9ac29b88b": {
+    "orgao": "Ufes - Universidade Federal do Espírito Santo",
+    "cargo": "Professor - Contabilidade E Finanças Públicas",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-23"
+  },
+  "e-acadecdd4b5f": {
+    "orgao": "UENP - Universidade Estadual do Norte do Paraná",
+    "cargo": "Professor De Ensino Superior - Ciências Contábeis",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-23"
+  },
+  "e-5516a9874bc5": {
+    "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
+    "cargo": "Analista De Controle Interno",
+    "motivo": "rotina diária: inscrição termina hoje (23/12/2026) pelo registro; a matéria do PCI diz 22/12/2026 às 23h59. Edital 2026/305 do ISGH não pôde ser baixado (robots) e a página ps.isgh.org.br não mostra data. Além disso o salário gravado R$ 3.334,44 não bate com o R$ 5.028,83 da matéria",
+    "em": "2026-12-23"
+  },
+  "e-4822fc305a53": {
+    "orgao": "Prefeitura de Osório",
+    "cargo": "Estagiário - Ciências Contábeis",
+    "motivo": "rotina diária: estágio (Estagiário - Ciências Contábeis, CIEE-RS, bolsa até R$ 1.100): não é cargo para contador",
+    "em": "2026-12-23"
+  },
+  "e-ad390f8140eb": {
+    "orgao": "SAELP - Serviço de Água, Esgoto e Limpeza Pública de Bandeira do Sul",
+    "cargo": "Agente Administrativo - Tesoureiro",
+    "motivo": "rotina diária: inscrição presencial no processo seletivo SAELP (Edital 003/2026) é só em 23/12/2026 às 13h, ou seja, termina hoje; sem edital oficial (só PCI)",
+    "em": "2026-12-23"
   }
 }

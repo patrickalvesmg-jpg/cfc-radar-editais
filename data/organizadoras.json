@@ -33,7 +33,7 @@
   {
     "dominio": "access.org.br",
     "nome": "Instituto Access",
-    "editais": 20,
+    "editais": 19,
     "fontePrimaria": true,
     "site": "https://concursos.access.org.br/",
     "estados": [
@@ -196,6 +196,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "igeduc.selecao.net.br",
+    "nome": "Igeduc",
+    "editais": 12,
+    "fontePrimaria": false,
+    "site": "https://igeduc.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutoconsulplan.org.br",
     "nome": "Instituto Consulplan",
     "editais": 12,
@@ -247,15 +256,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "igeduc.selecao.net.br",
-    "nome": "Igeduc",
-    "editais": 11,
-    "fontePrimaria": false,
-    "site": "https://igeduc.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "vunesp.com.br",
     "nome": "VUNESP",
     "editais": 11,
@@ -273,7 +273,7 @@
   {
     "dominio": "avancasp.org.br",
     "nome": "AvançaSP",
-    "editais": 8,
+    "editais": 9,
     "fontePrimaria": true,
     "site": "https://www.avancasp.org.br/",
     "estados": [
@@ -353,6 +353,22 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "consesp.com.br",
+    "nome": "CONSESP",
+    "editais": 7,
+    "fontePrimaria": false,
+    "site": "https://www.consesp.com.br/",
+    "estados": [
+      "GO",
+      "MG",
+      "MS",
+      "PR",
+      "SC",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "inepam.org.br",
     "nome": "INEPAM",
     "editais": 7,
@@ -386,22 +402,6 @@
     "fontePrimaria": false,
     "site": "https://abcp.selecao.net.br/",
     "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "consesp.com.br",
-    "nome": "CONSESP",
-    "editais": 6,
-    "fontePrimaria": false,
-    "site": "https://www.consesp.com.br/",
-    "estados": [
-      "GO",
-      "MG",
-      "MS",
-      "PR",
-      "SC",
-      "SP"
-    ],
     "situacao": "reserva"
   },
   {
@@ -1118,6 +1118,41 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "idecan.org.br",
+    "nome": "IDECAN",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://idecan.org.br/",
+    "estados": [
+      "AC",
+      "AL",
+      "AP",
+      "BA",
+      "CE",
+      "DF",
+      "ES",
+      "GO",
+      "MA",
+      "MG",
+      "MS",
+      "PA",
+      "PB",
+      "PE",
+      "PI",
+      "PR",
+      "RJ",
+      "RN",
+      "RO",
+      "RR",
+      "RS",
+      "SC",
+      "SE",
+      "SP",
+      "TO"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "idhtec.org.br",
     "nome": "IDHTec",
     "editais": 2,
@@ -1392,6 +1427,17 @@
     "fontePrimaria": false,
     "site": "https://assis.sp.leg.br/",
     "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "auctorconsultoria.com.br",
+    "nome": "Auctor Consultoria",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://www.auctorconsultoria.com.br/",
+    "estados": [
+      "MG"
+    ],
     "situacao": "reserva"
   },
   {
@@ -1761,41 +1807,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "idecan.org.br",
-    "nome": "IDECAN",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://idecan.org.br/",
-    "estados": [
-      "AC",
-      "AL",
-      "AP",
-      "BA",
-      "CE",
-      "DF",
-      "ES",
-      "GO",
-      "MA",
-      "MG",
-      "MS",
-      "PA",
-      "PB",
-      "PE",
-      "PI",
-      "PR",
-      "RJ",
-      "RN",
-      "RO",
-      "RR",
-      "RS",
-      "SC",
-      "SE",
-      "SP",
-      "TO"
-    ],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "idepi.org.br",
     "nome": "IDEPI",
     "editais": 1,
@@ -1947,20 +1958,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.org.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.selecao.net.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.org.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2672,17 +2683,6 @@
     "site": "https://atena.listaeditais.com.br/",
     "estados": [
       "SC"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "auctorconsultoria.com.br",
-    "nome": "Auctor Consultoria",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://www.auctorconsultoria.com.br/",
-    "estados": [
-      "MG"
     ],
     "situacao": "reserva"
   },
