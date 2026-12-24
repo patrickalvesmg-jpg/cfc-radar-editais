@@ -2,7 +2,7 @@
   {
     "dominio": "ibgpconcursos.com.br",
     "nome": "IBGP Concursos",
-    "editais": 35,
+    "editais": 36,
     "fontePrimaria": false,
     "site": "https://ibgpconcursos.com.br/",
     "estados": [
@@ -115,6 +115,24 @@
     "situacao": "em_uso"
   },
   {
+    "dominio": "legalleconcursos.com.br",
+    "nome": "Legalle Concursos",
+    "editais": 15,
+    "fontePrimaria": false,
+    "site": "https://portal.editais.legalleconcursos.com.br/",
+    "estados": [
+      "BA",
+      "MG",
+      "PI",
+      "PR",
+      "RO",
+      "RS",
+      "SC",
+      "SP"
+    ],
+    "situacao": "em_uso"
+  },
+  {
     "dominio": "consulpam.com.br",
     "nome": "Consulpam",
     "editais": 14,
@@ -138,24 +156,6 @@
       "SC",
       "SP",
       "TO"
-    ],
-    "situacao": "em_uso"
-  },
-  {
-    "dominio": "legalleconcursos.com.br",
-    "nome": "Legalle Concursos",
-    "editais": 14,
-    "fontePrimaria": false,
-    "site": "https://portal.editais.legalleconcursos.com.br/",
-    "estados": [
-      "BA",
-      "MG",
-      "PI",
-      "PR",
-      "RO",
-      "RS",
-      "SC",
-      "SP"
     ],
     "situacao": "em_uso"
   },
@@ -284,41 +284,9 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "ibam-concursos.org.br",
-    "nome": "IBAM Concursos",
-    "editais": 8,
-    "fontePrimaria": false,
-    "site": "https://www.ibam-concursos.org.br/",
-    "estados": [
-      "AL",
-      "BA",
-      "ES",
-      "MG",
-      "PE",
-      "RJ",
-      "SC",
-      "SP"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "indepac.selecao.net.br",
-    "nome": "INDEPAC",
-    "editais": 8,
-    "fontePrimaria": false,
-    "site": "https://indepac.selecao.net.br/",
-    "estados": [
-      "MG",
-      "PR",
-      "SC",
-      "SP"
-    ],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "quadrix.org.br",
     "nome": "Instituto Quadrix",
-    "editais": 8,
+    "editais": 9,
     "fontePrimaria": false,
     "site": "https://www.quadrix.org.br/",
     "estados": [
@@ -353,6 +321,47 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "selecon-mt.selecao.net.br",
+    "nome": "Selecon mt",
+    "editais": 9,
+    "fontePrimaria": false,
+    "site": "https://selecon-mt.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "ibam-concursos.org.br",
+    "nome": "IBAM Concursos",
+    "editais": 8,
+    "fontePrimaria": false,
+    "site": "https://www.ibam-concursos.org.br/",
+    "estados": [
+      "AL",
+      "BA",
+      "ES",
+      "MG",
+      "PE",
+      "RJ",
+      "SC",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "indepac.selecao.net.br",
+    "nome": "INDEPAC",
+    "editais": 8,
+    "fontePrimaria": false,
+    "site": "https://indepac.selecao.net.br/",
+    "estados": [
+      "MG",
+      "PR",
+      "SC",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "consesp.com.br",
     "nome": "CONSESP",
     "editais": 7,
@@ -383,15 +392,6 @@
     "editais": 7,
     "fontePrimaria": false,
     "site": "https://institutoibepp.com.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "selecon-mt.selecao.net.br",
-    "nome": "Selecon mt",
-    "editais": 7,
-    "fontePrimaria": false,
-    "site": "https://selecon-mt.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -779,6 +779,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "institutoaplicativa.selecao.net.br",
+    "nome": "Institutoaplicativa",
+    "editais": 4,
+    "fontePrimaria": false,
+    "site": "https://institutoaplicativa.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutoibed.org",
     "nome": "Institutoibed",
     "editais": 4,
@@ -887,6 +896,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "icap.selecao.net.br",
+    "nome": "ICAP",
+    "editais": 3,
+    "fontePrimaria": false,
+    "site": "https://icap.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutoatame.org.br",
     "nome": "Instituto Atame",
     "editais": 3,
@@ -903,15 +921,6 @@
     "editais": 3,
     "fontePrimaria": false,
     "site": "https://institutovicentenelson.com.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "institutoaplicativa.selecao.net.br",
-    "nome": "Institutoaplicativa",
-    "editais": 3,
-    "fontePrimaria": false,
-    "site": "https://institutoaplicativa.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1260,6 +1269,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "ipge.selecao.net.br",
+    "nome": "IPGE",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://ipge.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "rboconcursos.selecao.net.br",
     "nome": "RBO Concursos",
     "editais": 2,
@@ -1383,6 +1401,15 @@
       "SP"
     ],
     "situacao": "em_uso"
+  },
+  {
+    "dominio": "ameosc.selecao.net.br",
+    "nome": "Ameosc",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://ameosc.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
   },
   {
     "dominio": "amvapsaude.com.br",
@@ -1999,15 +2026,6 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutounique.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "ipge.selecao.net.br",
-    "nome": "IPGE",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://ipge.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
