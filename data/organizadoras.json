@@ -70,6 +70,24 @@
     "situacao": "em_uso"
   },
   {
+    "dominio": "legalleconcursos.com.br",
+    "nome": "Legalle Concursos",
+    "editais": 16,
+    "fontePrimaria": false,
+    "site": "https://portal.editais.legalleconcursos.com.br/",
+    "estados": [
+      "BA",
+      "MG",
+      "PI",
+      "PR",
+      "RO",
+      "RS",
+      "SC",
+      "SP"
+    ],
+    "situacao": "em_uso"
+  },
+  {
     "dominio": "concursosfcc.com.br",
     "nome": "FCC",
     "editais": 15,
@@ -110,24 +128,6 @@
     "site": "https://portal.glconsultoria.com.br/",
     "estados": [
       "MG",
-      "SP"
-    ],
-    "situacao": "em_uso"
-  },
-  {
-    "dominio": "legalleconcursos.com.br",
-    "nome": "Legalle Concursos",
-    "editais": 15,
-    "fontePrimaria": false,
-    "site": "https://portal.editais.legalleconcursos.com.br/",
-    "estados": [
-      "BA",
-      "MG",
-      "PI",
-      "PR",
-      "RO",
-      "RS",
-      "SC",
       "SP"
     ],
     "situacao": "em_uso"
@@ -797,6 +797,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "institutoibest.org.br",
+    "nome": "Institutoibest",
+    "editais": 4,
+    "fontePrimaria": false,
+    "site": "https://institutoibest.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "integribrasil.com.br",
     "nome": "Integri Brasil",
     "editais": 4,
@@ -1247,15 +1256,6 @@
     "editais": 2,
     "fontePrimaria": false,
     "site": "https://institutoideap.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "institutoibest.org.br",
-    "nome": "Institutoibest",
-    "editais": 2,
-    "fontePrimaria": false,
-    "site": "https://institutoibest.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1985,20 +1985,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.selecao.net.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.org.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.selecao.net.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2026,6 +2026,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutounique.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutounivida.org.br",
+    "nome": "Institutounivida",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutounivida.org.br/",
     "estados": [],
     "situacao": "reserva"
   },

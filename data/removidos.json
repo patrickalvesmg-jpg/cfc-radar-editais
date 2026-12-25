@@ -1234,5 +1234,11 @@
     "cargo": "Técnico Em Contabilidade",
     "motivo": "substituído por e-b2fb4da5de7c (data nova)",
     "em": "2026-12-24"
+  },
+  "e-866b1470c7ce": {
+    "orgao": "UFMT - Universidade Federal de Mato Grosso",
+    "cargo": "Professor - Ciências Contábeis",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2026-12-25"
   }
 }
