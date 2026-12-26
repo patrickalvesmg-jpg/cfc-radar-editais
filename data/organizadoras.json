@@ -925,6 +925,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "institutoideap.org.br",
+    "nome": "Instituto IDEAP",
+    "editais": 3,
+    "fontePrimaria": false,
+    "site": "https://institutoideap.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutovicentenelson.com.br",
     "nome": "Instituto Vicente Nelson",
     "editais": 3,
@@ -1251,15 +1260,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoideap.org.br",
-    "nome": "Instituto IDEAP",
-    "editais": 2,
-    "fontePrimaria": false,
-    "site": "https://institutoideap.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoverbena.ufg.br",
     "nome": "Institutoverbena",
     "editais": 2,
@@ -1276,6 +1276,19 @@
     "site": "https://ipge.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
+  },
+  {
+    "dominio": "marinha.mil.br",
+    "nome": "Marinha do Brasil",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://www.marinha.mil.br/",
+    "estados": [
+      "DF",
+      "MS",
+      "RJ"
+    ],
+    "situacao": "orgao_publico"
   },
   {
     "dominio": "rboconcursos.selecao.net.br",
@@ -1435,6 +1448,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://araujos.mg.gov.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "areadocandidato.marinha.mil.br",
+    "nome": "Areadocandidato",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://areadocandidato.marinha.mil.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1985,20 +2007,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.org.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.selecao.net.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.org.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2221,20 +2243,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "processoseletivo.torres.rs.gov.br",
-    "nome": "Processoseletivo",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://processoseletivo.torres.rs.gov.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "processoseletivo.igesdf.org.br",
     "nome": "Processoseletivo",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://processoseletivo.igesdf.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "processoseletivo.torres.rs.gov.br",
+    "nome": "Processoseletivo",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://processoseletivo.torres.rs.gov.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2267,6 +2289,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://ps-adm-871.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "pss.uemg.br",
+    "nome": "PSS",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://pss.uemg.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -4685,19 +4716,6 @@
       "PI"
     ],
     "situacao": "reserva"
-  },
-  {
-    "dominio": "marinha.mil.br",
-    "nome": "Marinha do Brasil",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://www.marinha.mil.br/",
-    "estados": [
-      "DF",
-      "MS",
-      "RJ"
-    ],
-    "situacao": "orgao_publico"
   },
   {
     "dominio": "metrocapital.com.br",

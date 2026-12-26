@@ -1359,7 +1359,7 @@
  },
  "e-8fc716821b6e": {
   "arquivo": "data/editais-pdf/e-8fc716821b6e-f2cc46dc.pdf",
-  "baixadoEm": "2026-12-25",
+  "baixadoEm": "2026-12-26",
   "bytes": 1194299,
   "origem": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2579/b73f7a90809b1cfba69f96a8d494b10a.pdf",
   "sha256_8": "f2cc46dc"
@@ -1545,6 +1545,13 @@
   "bytes": 1206762,
   "origem": "https://www.quartelgeral.mg.gov.br/painel_dados/twd_paginas/16122026-032946/documentos/9ef3c47f04a41cb4963c759d6089b8e5.pdf",
   "sha256_8": "b59cc185"
+ },
+ "e-a0412cfd9e47": {
+  "arquivo": "data/editais-pdf/e-a0412cfd9e47-5a5fcb07.pdf",
+  "baixadoEm": "2026-12-26",
+  "bytes": 1036074,
+  "origem": "https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-PENDENCIAS.pdf",
+  "sha256_8": "5a5fcb07"
  },
  "e-a073fa74551e": {
   "arquivo": "data/editais-pdf/e-a073fa74551e-69e0a6fd.pdf",
@@ -1800,7 +1807,7 @@
  },
  "e-b710404b1db4": {
   "arquivo": "data/editais-pdf/e-b710404b1db4-bdc5847d.pdf",
-  "baixadoEm": "2026-12-25",
+  "baixadoEm": "2026-12-26",
   "bytes": 162574,
   "origem": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24446/?file=site/anexos/792/01%20-%20ANEXO%20I%20-%20REQUISITOS_PCD.pdf",
   "sha256_8": "bdc5847d"
