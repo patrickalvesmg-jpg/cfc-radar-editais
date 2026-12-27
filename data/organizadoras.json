@@ -425,6 +425,28 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "funvapi.com.br",
+    "nome": "FUNVAPI",
+    "editais": 6,
+    "fontePrimaria": false,
+    "site": "https://www.funvapi.com.br/",
+    "estados": [
+      "AL",
+      "AM",
+      "CE",
+      "GO",
+      "MA",
+      "PA",
+      "PB",
+      "PE",
+      "PI",
+      "RN",
+      "RO",
+      "RR"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutoindec.org.br",
     "nome": "Instituto INDEC",
     "editais": 6,
@@ -501,28 +523,6 @@
       "SE",
       "SP",
       "TO"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "funvapi.com.br",
-    "nome": "FUNVAPI",
-    "editais": 5,
-    "fontePrimaria": false,
-    "site": "https://www.funvapi.com.br/",
-    "estados": [
-      "AL",
-      "AM",
-      "CE",
-      "GO",
-      "MA",
-      "PA",
-      "PB",
-      "PE",
-      "PI",
-      "RN",
-      "RO",
-      "RR"
     ],
     "situacao": "reserva"
   },
@@ -2007,20 +2007,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.selecao.net.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.org.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.selecao.net.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.selecao.net.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2243,20 +2243,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "processoseletivo.igesdf.org.br",
-    "nome": "Processoseletivo",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://processoseletivo.igesdf.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "processoseletivo.torres.rs.gov.br",
     "nome": "Processoseletivo",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://processoseletivo.torres.rs.gov.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "processoseletivo.igesdf.org.br",
+    "nome": "Processoseletivo",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://processoseletivo.igesdf.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2289,15 +2289,6 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://ps-adm-871.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "pss.uemg.br",
-    "nome": "PSS",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://pss.uemg.br/",
     "estados": [],
     "situacao": "reserva"
   },
