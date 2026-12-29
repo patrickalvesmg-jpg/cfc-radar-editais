@@ -1595,6 +1595,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "cieers.org.br",
+    "nome": "Cieers",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://cieers.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "cmmconcursos.com.br",
     "nome": "CMM Concursos",
     "editais": 1,
@@ -2243,20 +2252,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "processoseletivo.torres.rs.gov.br",
-    "nome": "Processoseletivo",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://processoseletivo.torres.rs.gov.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "processoseletivo.igesdf.org.br",
     "nome": "Processoseletivo",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://processoseletivo.igesdf.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "processoseletivo.torres.rs.gov.br",
+    "nome": "Processoseletivo",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://processoseletivo.torres.rs.gov.br/",
     "estados": [],
     "situacao": "reserva"
   },

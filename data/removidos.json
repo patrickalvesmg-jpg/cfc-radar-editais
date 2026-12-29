@@ -1264,5 +1264,23 @@
     "cargo": "Estagiário - Ciências Contábeis",
     "motivo": "rotina diária: Estágio (bolsa R$ 1.500,00 via CIEE-RS, Edital 394): não é cargo para contador",
     "em": "2026-12-28"
+  },
+  "e-b2fe1736ed97": {
+    "orgao": "Prefeitura de Gramado",
+    "cargo": "Técnico Em Contabilidade",
+    "motivo": "rotina diária: Estágio não obrigatório (CIEE-RS, Edital 07/2026, cadastro reserva, bolsa até R$ 1.445,90): não é cargo para contador (regra de estágio). Fonte: matéria do PCI; PDFs do disco são só relatório institucional do CIEE.",
+    "em": "2026-12-29"
+  },
+  "e-34e5af72690e": {
+    "orgao": "Prefeitura de Jaguari",
+    "cargo": "Estagiário - Contabilidade",
+    "motivo": "rotina diária: Programa Bolsa Estágio da Prefeitura de Jaguari/RS: cargo 'Estagiário - Contabilidade' é estágio, não é cargo para contador.",
+    "em": "2026-12-29"
+  },
+  "e-78df368c09d7": {
+    "orgao": "ADE Sampa - Agência São Paulo de Desenvolvimento",
+    "cargo": "Estagiário De Ciências Contábeis",
+    "motivo": "rotina diária: ADE Sampa: seleção de estagiários de nível superior (cadastro reserva), cargo 'Estagiário de Ciências Contábeis' é estágio, não é cargo para contador. Inscrição também termina em 31/12/2026.",
+    "em": "2026-12-29"
   }
 }
