@@ -1595,15 +1595,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "cieers.org.br",
-    "nome": "Cieers",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://cieers.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "cmmconcursos.com.br",
     "nome": "CMM Concursos",
     "editais": 1,
