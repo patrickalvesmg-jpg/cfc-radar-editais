@@ -1282,5 +1282,47 @@
     "cargo": "Estagiário De Ciências Contábeis",
     "motivo": "rotina diária: ADE Sampa: seleção de estagiários de nível superior (cadastro reserva), cargo 'Estagiário de Ciências Contábeis' é estágio, não é cargo para contador. Inscrição também termina em 31/12/2026.",
     "em": "2026-12-29"
+  },
+  "e-5304cfd5f1d9": {
+    "orgao": "Câmara de Afonso Bezerra",
+    "cargo": "Analista De Controle Interno",
+    "motivo": "substituído por e-18a617785af1 (data nova)",
+    "em": "2027-01-01"
+  },
+  "e-a0412cfd9e47": {
+    "orgao": "Câmara de Pendências",
+    "cargo": "Contador",
+    "motivo": "substituído por e-e7998254b679 (data nova)",
+    "em": "2027-01-01"
+  },
+  "e-cddf1b7a5df2": {
+    "orgao": "Câmara de Natividade da Serra",
+    "cargo": "Controlador Interno",
+    "motivo": "substituído por e-b564a8ed983e (data nova)",
+    "em": "2027-01-01"
+  },
+  "e-52514b31318b": {
+    "orgao": "IFPI - Instituto Federal de Educação, Ciência e Tecnologia do Piauí",
+    "cargo": "Professor Substituto - Contabilidade",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2027-01-01"
+  },
+  "e-65dc4fae4f5d": {
+    "orgao": "UERR - Universidade Estadual de Roraima",
+    "cargo": "Professor - Ciências Contábeis",
+    "motivo": "rotina diária: cargo de professor: não é cargo para contador",
+    "em": "2027-01-01"
+  },
+  "e-46e30eb9ca55": {
+    "orgao": "PREFEITURA DE SANTA MARIA DAS BARREIRAS",
+    "cargo": "Contador",
+    "motivo": "rotina diária: Edital 001/2026 de Santa Maria das Barreiras/PA é só de ACS e ACE: não tem cargo de Contador",
+    "em": "2027-01-01"
+  },
+  "e-df5dabd6c853": {
+    "orgao": "EMPRESA DE PESQUISA AGROPECUÁRIA DE MINAS GERAIS - EPAMIG",
+    "cargo": "Ana-B-17-01 A 17-03 – Analista B – Gestão Orçamentária, Contratos e Convênios – Sede — Dpco (belo Horizonte)",
+    "motivo": "rotina diária: Analista B Gestão Orçamentária (529) exige Administração, Adm. Pública ou Gestão Pública: não cita Ciências Contábeis",
+    "em": "2027-01-01"
   }
 }

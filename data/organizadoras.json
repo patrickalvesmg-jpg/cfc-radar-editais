@@ -2,7 +2,7 @@
   {
     "dominio": "ibgpconcursos.com.br",
     "nome": "IBGP Concursos",
-    "editais": 36,
+    "editais": 44,
     "fontePrimaria": false,
     "site": "https://ibgpconcursos.com.br/",
     "estados": [
@@ -51,7 +51,7 @@
   {
     "dominio": "objetivas.com.br",
     "nome": "Objetiva Concursos",
-    "editais": 17,
+    "editais": 19,
     "fontePrimaria": false,
     "site": "https://objetivas.com.br/",
     "estados": [
@@ -779,6 +779,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "institutovicentenelson.com.br",
+    "nome": "Instituto Vicente Nelson",
+    "editais": 4,
+    "fontePrimaria": false,
+    "site": "https://institutovicentenelson.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutoaplicativa.selecao.net.br",
     "nome": "Institutoaplicativa",
     "editais": 4,
@@ -934,15 +943,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutovicentenelson.com.br",
-    "nome": "Instituto Vicente Nelson",
-    "editais": 3,
-    "fontePrimaria": false,
-    "site": "https://institutovicentenelson.com.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoreferencia.org.br",
     "nome": "Institutoreferencia",
     "editais": 3,
@@ -1046,6 +1046,37 @@
     "estados": [
       "MG",
       "SC"
+    ],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "cafelandia.pr.gov.br",
+    "nome": "Cafelandia",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://cafelandia.pr.gov.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "cesgranrio.org.br",
+    "nome": "Cesgranrio",
+    "editais": 2,
+    "fontePrimaria": false,
+    "site": "https://www.cesgranrio.org.br/",
+    "estados": [
+      "BA",
+      "DF",
+      "MT",
+      "PA",
+      "PE",
+      "RJ",
+      "RN",
+      "RO",
+      "RS",
+      "SE",
+      "SP",
+      "TO"
     ],
     "situacao": "reserva"
   },
@@ -1564,28 +1595,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "cesgranrio.org.br",
-    "nome": "Cesgranrio",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://www.cesgranrio.org.br/",
-    "estados": [
-      "BA",
-      "DF",
-      "MT",
-      "PA",
-      "PE",
-      "RJ",
-      "RN",
-      "RO",
-      "RS",
-      "SE",
-      "SP",
-      "TO"
-    ],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "cge.am.gov.br",
     "nome": "CGE",
     "editais": 1,
@@ -1651,6 +1660,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://cotec-fadenor.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "cpc.uerr.edu.br",
+    "nome": "CPC",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://cpc.uerr.edu.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1944,6 +1962,18 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "aplicativa.net.br",
+    "nome": "Instituto Aplicativa",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://www.aplicativa.net.br/",
+    "estados": [
+      "MG",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutodom.selecao.net.br",
     "nome": "Institutodom",
     "editais": 1,
@@ -2007,20 +2037,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutoselecao.org.br",
-    "nome": "Institutoselecao",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://institutoselecao.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoselecao.selecao.net.br",
     "nome": "Institutoselecao",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://institutoselecao.selecao.net.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutoselecao.org.br",
+    "nome": "Institutoselecao",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://institutoselecao.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2243,20 +2273,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "processoseletivo.igesdf.org.br",
-    "nome": "Processoseletivo",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://processoseletivo.igesdf.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "processoseletivo.torres.rs.gov.br",
     "nome": "Processoseletivo",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://processoseletivo.torres.rs.gov.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "processoseletivo.igesdf.org.br",
+    "nome": "Processoseletivo",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://processoseletivo.igesdf.org.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2352,6 +2382,15 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://selecoespublicas.com.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "seletivos.ifpi.edu.br",
+    "nome": "Seletivos",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://seletivos.ifpi.edu.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -4484,18 +4523,6 @@
       "ES",
       "RJ",
       "SC",
-      "SP"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "aplicativa.net.br",
-    "nome": "Instituto Aplicativa",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://www.aplicativa.net.br/",
-    "estados": [
-      "MG",
       "SP"
     ],
     "situacao": "reserva"
