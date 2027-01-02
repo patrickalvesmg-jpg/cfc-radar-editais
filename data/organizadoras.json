@@ -779,15 +779,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "institutovicentenelson.com.br",
-    "nome": "Instituto Vicente Nelson",
-    "editais": 4,
-    "fontePrimaria": false,
-    "site": "https://institutovicentenelson.com.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "institutoaplicativa.selecao.net.br",
     "nome": "Institutoaplicativa",
     "editais": 4,
@@ -872,6 +863,15 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "concursosinbraedem.org.br",
+    "nome": "Concursosinbraedem",
+    "editais": 3,
+    "fontePrimaria": false,
+    "site": "https://concursosinbraedem.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "fenix.selecao.site",
     "nome": "FENIX",
     "editais": 3,
@@ -939,6 +939,15 @@
     "editais": 3,
     "fontePrimaria": false,
     "site": "https://institutoideap.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "institutovicentenelson.com.br",
+    "nome": "Instituto Vicente Nelson",
+    "editais": 3,
+    "fontePrimaria": false,
+    "site": "https://institutovicentenelson.com.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1629,15 +1638,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "concursosinbraedem.org.br",
-    "nome": "Concursosinbraedem",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://concursosinbraedem.org.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "conscamweb.com.br",
     "nome": "CONSCAM",
     "editais": 1,
@@ -1660,15 +1660,6 @@
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://cotec-fadenor.selecao.net.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "cpc.uerr.edu.br",
-    "nome": "CPC",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://cpc.uerr.edu.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -1959,18 +1950,6 @@
     "fontePrimaria": false,
     "site": "https://inbraedem.selecao.net.br/",
     "estados": [],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "aplicativa.net.br",
-    "nome": "Instituto Aplicativa",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://www.aplicativa.net.br/",
-    "estados": [
-      "MG",
-      "SP"
-    ],
     "situacao": "reserva"
   },
   {
@@ -2273,20 +2252,20 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "processoseletivo.torres.rs.gov.br",
-    "nome": "Processoseletivo",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://processoseletivo.torres.rs.gov.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "processoseletivo.igesdf.org.br",
     "nome": "Processoseletivo",
     "editais": 1,
     "fontePrimaria": false,
     "site": "https://processoseletivo.igesdf.org.br/",
+    "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "processoseletivo.torres.rs.gov.br",
+    "nome": "Processoseletivo",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://processoseletivo.torres.rs.gov.br/",
     "estados": [],
     "situacao": "reserva"
   },
@@ -2386,15 +2365,6 @@
     "situacao": "reserva"
   },
   {
-    "dominio": "seletivos.ifpi.edu.br",
-    "nome": "Seletivos",
-    "editais": 1,
-    "fontePrimaria": false,
-    "site": "https://seletivos.ifpi.edu.br/",
-    "estados": [],
-    "situacao": "reserva"
-  },
-  {
     "dominio": "sigmams.com.br",
     "nome": "Sigma",
     "editais": 1,
@@ -2485,6 +2455,18 @@
     "fontePrimaria": false,
     "site": "https://unirv.edu.br/",
     "estados": [],
+    "situacao": "reserva"
+  },
+  {
+    "dominio": "urca.br",
+    "nome": "URCA",
+    "editais": 1,
+    "fontePrimaria": false,
+    "site": "https://www.urca.br/",
+    "estados": [
+      "CE",
+      "PE"
+    ],
     "situacao": "reserva"
   },
   {
@@ -4528,6 +4510,18 @@
     "situacao": "reserva"
   },
   {
+    "dominio": "aplicativa.net.br",
+    "nome": "Instituto Aplicativa",
+    "editais": 0,
+    "fontePrimaria": false,
+    "site": "https://www.aplicativa.net.br/",
+    "estados": [
+      "MG",
+      "SP"
+    ],
+    "situacao": "reserva"
+  },
+  {
     "dominio": "institutobrasil.net.br",
     "nome": "Instituto Brasil",
     "editais": 0,
@@ -6207,18 +6201,6 @@
     "fontePrimaria": false,
     "site": "https://www.upenet.com.br/",
     "estados": [
-      "PE"
-    ],
-    "situacao": "reserva"
-  },
-  {
-    "dominio": "urca.br",
-    "nome": "URCA",
-    "editais": 0,
-    "fontePrimaria": false,
-    "site": "https://www.urca.br/",
-    "estados": [
-      "CE",
       "PE"
     ],
     "situacao": "reserva"
